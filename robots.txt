@@ -1,2 +1,3 @@
+# Nog niet live: niet indexeren
 User-agent: *
 Disallow: /

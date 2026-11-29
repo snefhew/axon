@@ -1,0 +1,55 @@
+# Axon
+
+> Axon bouwt websites voor zzp'ers en het mkb. Een site kost vanaf €199 eenmalig en staat binnen twee weken online. Hosting kost €14,99 per maand, of €19,99 per maand met onderhoud (updates, kleine aanpassingen, SEO en GEO bijhouden). Extra's zoals een AI-chatbot, automatiseringen, een prijscalculator of online afspraken gaan in overleg, met een vaste prijs vooraf. Alle prijzen exclusief btw.
+
+## Pagina's
+
+### Websites
+
+- [Website laten maken als zzp'er](https://snefhew.github.io/axon/website-laten-maken-zzp/): Een eigen website als zzp'er, binnen twee weken online. Eigen ontwerp, vindbaar in Google en AI-zoekers, vanaf €199. Hosting vanaf €14,99 per maand.
+- [Website laten maken voor het mkb](https://snefhew.github.io/axon/website-laten-maken-mkb/): Een website voor je mkb-bedrijf met een pagina per dienst of vestiging, blog en slimme extra's. Vaste prijs vooraf, één vast aanspreekpunt.
+- [Onepager laten maken](https://snefhew.github.io/axon/onepager-laten-maken/): Een onepager laten maken: alles over je bedrijf op één pagina. Snel, overzichtelijk en goed vindbaar. Vanaf €199, binnen twee weken live.
+- [Een betaalbare website met een vaste prijs](https://snefhew.github.io/axon/website-laten-maken-vaste-prijs/): Een betaalbare website laten maken met een vaste prijs vooraf. Vanaf €199, zonder verborgen kosten of jaarcontract.
+- [Je website vernieuwen](https://snefhew.github.io/axon/website-vernieuwen/): Je huidige website is verouderd of traag? Axon vernieuwt hem met een eigen ontwerp, betere vindbaarheid en een vaste prijs.
+
+### Hosting
+
+- [Website hosting](https://snefhew.github.io/axon/website-hosting/): Snelle, veilige hosting voor je website met domein, SSL en dagelijkse back-ups. €14,99 per maand of €19,99 met onderhoud. Maandelijks opzegbaar.
+- [Website onderhoud](https://snefhew.github.io/axon/website-onderhoud/): Website onderhoud voor €19,99 per maand: hosting, updates, beveiliging, kleine aanpassingen elke maand en SEO bijhouden.
+
+### Vindbaarheid
+
+- [Vindbaar in Google en in AI-zoekers](https://snefhew.github.io/axon/seo-en-geo/): Elke site van Axon wordt gebouwd om gevonden te worden: in Google (SEO) en in AI-zoekers als ChatGPT en Perplexity (GEO).
+
+### Extra's
+
+- [Een AI-chatbot op je website](https://snefhew.github.io/axon/ai-chatbot-op-je-website/): Een AI-chatbot op je website die vragen van bezoekers beantwoordt, dag en nacht. Getraind op jouw diensten, prijzen en werkwijze.
+- [Automatiseringen voor je bedrijf](https://snefhew.github.io/axon/automatiseringen-voor-je-bedrijf/): Laat terugkerend werk vanzelf gaan: offertes, bevestigingsmails, opvolging en meldingen. Automatiseringen gekoppeld aan je website.
+- [Een prijscalculator op je website](https://snefhew.github.io/axon/prijscalculator-op-je-website/): Laat klanten op je website direct zien wat het kost. Een prijscalculator op maat, zoals de routecalculator voor Le Grand Service.
+- [Online afspraken via je website](https://snefhew.github.io/axon/online-afspraken-op-je-website/): Laat klanten zelf een afspraak inplannen via je website, met bevestiging en herinnering. Gekoppeld aan je agenda.
+- [Een meertalige website](https://snefhew.github.io/axon/meertalige-website/): Een website in het Nederlands en Engels, of meer talen. Goed vertaald, goed vindbaar per taal.
+
+### Werk
+
+- [Mentink op Maat](https://snefhew.github.io/axon/werk/mentink-op-maat/): Hoe Axon de website van Mentink op Maat bouwde: een onepager met pakketten en tarieven, vindbaar in Google en AI-zoekers.
+- [Le Grand Service](https://snefhew.github.io/axon/werk/le-grand-service/): Hoe Axon de website van Le Grand Service bouwde: ontwerp op maat, een prijscalculator met de echte route en de hele site in twee talen.
+
+### Branches
+
+- [Website voor boekhouders](https://snefhew.github.io/axon/website-voor-boekhouder/): Een website voor je boekhoud- of administratiekantoor met pakketten, tarieven en vertrouwen. Gebouwd door Axon, bekend van Mentink op Maat.
+- [Website voor taxibedrijven](https://snefhew.github.io/axon/website-voor-taxibedrijf/): Een website voor je taxibedrijf met prijscalculator, vaste ritprijzen en reserveren via WhatsApp. Gebouwd door Axon, bekend van Le Grand Service.
+- [Website voor coaches](https://snefhew.github.io/axon/website-voor-coach/): Een website voor je coachpraktijk die vertrouwen geeft en kennismakingen oplevert. Met online afspraken, aanpak en ervaringen van klanten.
+- [Website voor klusbedrijven](https://snefhew.github.io/axon/website-voor-klusbedrijf/): Een website voor je klus- of bouwbedrijf met projectfoto's, werkgebied en offerteaanvraag. Vindbaar in je regio.
+- [Website voor salons](https://snefhew.github.io/axon/website-voor-schoonheidssalon/): Een website voor je salon met behandelingen, prijslijst en online boeken. Mooi op telefoon, vindbaar in je buurt.
+- [Website voor praktijken](https://snefhew.github.io/axon/website-voor-fysiotherapeut/): Een website voor je praktijk met specialisaties, vergoedingen, aanmelden en het team. Duidelijk voor patiënten, vindbaar in je buurt.
+
+### Kennis
+
+- [Wat kost een website?](https://snefhew.github.io/axon/kennis/wat-kost-een-website/): Wat kost een website laten maken? De prijzen van zelf bouwen, een starter, een studio en een bureau op een rij, plus de kosten per maand.
+- [Onepager of meerdere pagina's?](https://snefhew.github.io/axon/kennis/onepager-of-meerdere-paginas/): Wanneer is een onepager genoeg en wanneer heb je meerdere pagina's nodig? De voor- en nadelen op een rij.
+- [Wat is GEO?](https://snefhew.github.io/axon/kennis/wat-is-geo/): GEO (generative engine optimization) zorgt dat AI-zoekers als ChatGPT, Perplexity en Claude jouw bedrijf noemen. Zo werkt het.
+- [De Wet DBA en je website](https://snefhew.github.io/axon/kennis/website-en-wet-dba/): Sinds de handhaving van de Wet DBA kijken opdrachtgevers beter naar ondernemerschap. Een eigen website helpt laten zien dat je zelfstandig ondernemer bent.
+- [Google Bedrijfsprofiel instellen](https://snefhew.github.io/axon/kennis/google-bedrijfsprofiel/): Zo stel je je Google Bedrijfsprofiel in, ook als zzp'er zonder winkel. Stap voor stap, met tips voor meer reviews.
+- [Welke gegevens moeten op je website?](https://snefhew.github.io/axon/kennis/verplichte-gegevens-op-je-website/): KvK-nummer, btw-id, contactgegevens en privacyverklaring: dit hoort op de website van je bedrijf.
+- [Een goede domeinnaam kiezen](https://snefhew.github.io/axon/kennis/domeinnaam-kiezen/): Zo kies je een domeinnaam voor je bedrijf: kort, makkelijk te spellen en op je eigen naam. Plus waarom .nl meestal de beste keuze is.
+- [Wix of laten maken?](https://snefhew.github.io/axon/kennis/wix-of-website-laten-maken/): Zelf een site bouwen met Wix of Squarespace, of hem laten maken? De voor- en nadelen eerlijk op een rij.
