@@ -356,7 +356,7 @@ related: website-voor-boekhouder, onepager-laten-maken, seo-en-geo
 
 Job Mentink is boekhouder voor zzp'ers en kleine bedrijven. Hij wilde een site die vertrouwen geeft, zijn vaste pakketten laat zien en aanvragen oplevert.
 
-## Wat Axon deed
+## De aanpak
 
 - Ontwerp en bouw van de complete onepager.
 - Pakketten met maandprijs en uurtarief in één overzicht.
@@ -384,7 +384,7 @@ related: website-voor-taxibedrijf, prijscalculator-op-je-website, meertalige-web
 
 De klant wilde een rustige, warme site die past bij premium vervoer, met één belofte: je weet vooraf wat de rit kost.
 
-## Wat Axon deed
+## De aanpak
 
 - Ontwerp op maat, helemaal in de stijl die de klant wilde.
 - Een prijscalculator die rekent met de echte route.
