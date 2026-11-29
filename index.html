@@ -4,190 +4,295 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Axon | Website laten maken voor zzp en mkb, met hosting</title>
-<meta name="description" content="Axon bouwt websites voor zzp'ers en kleine bedrijven. Vaste prijs vanaf €695, hosting vanaf €25 per maand, één vast aanspreekpunt.">
+<title>Axon | Websites voor zzp en mkb</title>
+<meta name="description" content="Axon bouwt websites voor zzp'ers en kleine bedrijven. Vanaf €199, in twee weken online, hosting vanaf €14,99 per maand.">
 <meta property="og:title" content="Axon | Websites voor zzp en mkb">
-<meta property="og:description" content="Vaste prijs vanaf €695, hosting vanaf €25 per maand, één vast aanspreekpunt.">
+<meta property="og:description" content="Vanaf €199, in twee weken online, hosting vanaf €14,99 per maand.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="og.jpg">
-<meta name="theme-color" content="#173a26">
+<meta name="theme-color" content="#0e2140">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2378a2dc'/%3E%3Cpath d='M8 24 16 7l8 17' fill='none' stroke='%230e2140' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='19' r='2.4' fill='%230e2140'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600&family=Funnel+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f5f1e8; --paper-2:#ece6d8; --white:#fffdf8;
-  --pine:#173a26; --pine-2:#24543a; --pine-soft:#dfe7dc;
-  --clay:#c4552f; --clay-dk:#a5431f;
-  --ink:#1d211e; --muted:#5e655f; --line:#d8d0bf;
-  --serif:'Funnel Display',system-ui,sans-serif; --sans:'Funnel Sans',system-ui,sans-serif;
+  --paper:#f2f4f7; --paper-2:#e6ebf2; --white:#fcfdfe;
+  --navy:#0e2140; --navy-2:#1b3a68; --night:#091629;
+  --blue:#78a2dc; --blue-dk:#5b87c6; --ice:#dce6f4; --fog:#b8c7de;
+  --sand:#dfe5ee;
+  --ink:#141b27; --muted:#5a6475; --line:#d3dbe6;
+  --display:'Funnel Display',system-ui,sans-serif; --sans:'Funnel Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
   --m:1;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
-.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.025em;line-height:1.05}
-h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:18px}
-.lede{color:var(--muted);font-size:19px;max-width:560px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-.03em;line-height:1}
+h2{font-size:clamp(40px,6vw,76px)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:56px}
+.sec-head p{color:var(--muted);max-width:360px}
+@media (hover:none){.hover-hint{display:none}}
 
 /* reveal: movement scales with --m, fades always stay */
-.rv{opacity:0;transform:translateY(calc(24px * var(--m)));transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv{opacity:0;transform:translateY(calc(28px * var(--m)));transition:opacity .9s ease,transform 1s var(--ease)}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){:root{--m:0}html{scroll-behavior:auto}}
 
 /* nav */
-header{position:sticky;top:0;z-index:50;background:rgba(245,241,232,.9);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
-header.scrolled{border-bottom-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-size:24px;font-weight:600;color:var(--pine)}
-.logo svg{width:26px;height:26px}
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s,border-color .35s,color .35s;border-bottom:1px solid transparent;color:var(--paper)}
+header.scrolled{background:rgba(242,244,247,.92);backdrop-filter:blur(12px);border-bottom-color:var(--line);color:var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-size:25px;font-weight:600;letter-spacing:-.02em}
+.logo svg{width:28px;height:28px}
 .nav-links{display:flex;gap:30px;align-items:center;font-size:16px}
-.nav-links a{text-decoration:none;color:var(--muted);transition:color .2s}
-.nav-links a:hover{color:var(--ink)}
-.nav-links a.cta{color:var(--white);background:var(--pine);padding:9px 18px;border-radius:6px}
-.nav-links a.cta:hover{background:var(--pine-2)}
-.burger{display:none;background:none;border:0;font:inherit;font-size:16px;color:var(--pine);cursor:pointer;padding:8px 0}
+.nav-links a{text-decoration:none;opacity:.75;transition:opacity .2s}
+.nav-links a:hover{opacity:1}
+.nav-links a.cta{opacity:1;color:var(--navy);background:var(--blue);padding:10px 18px;border-radius:8px;font-weight:600;transition:background .2s}
+.nav-links a.cta:hover{background:#8db2e4}
+.burger{display:none;font-size:16px;padding:8px 0}
 
-/* buttons: one solid, one underlined text link */
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--clay);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:15px 24px;border-radius:6px;box-shadow:0 2px 0 var(--clay-dk);transition:transform .15s,box-shadow .15s,background .2s}
-.btn:hover{background:var(--clay-dk);transform:translateY(-1px)}
-.btn:active{transform:translateY(1px);box-shadow:0 0 0 var(--clay-dk)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:var(--navy);text-decoration:none;font-weight:600;font-size:17px;padding:16px 26px;border-radius:10px;box-shadow:0 2px 0 var(--blue-dk),0 14px 30px -14px rgba(120,162,220,.7);transition:transform .15s,box-shadow .15s,background .2s}
+.btn:hover{background:#8db2e4;transform:translateY(-1px)}
+.btn:active{transform:translateY(1px);box-shadow:0 0 0 var(--blue-dk)}
 .btn svg{width:18px;height:18px;transition:transform .25s}
 .btn:hover svg{transform:translateX(3px)}
-.textlink{font-weight:600;color:var(--pine);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;text-decoration-color:rgba(23,58,38,.35);transition:text-decoration-color .2s}
-.textlink:hover{text-decoration-color:var(--pine)}
+.textlink{font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:6px;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);transition:text-decoration-color .2s}
+.textlink:hover{text-decoration-color:currentColor}
 
-/* hero */
-.hero{padding:72px 0 96px}
-.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
-.hero h1{font-size:clamp(40px,5.6vw,68px);margin-bottom:24px;color:var(--ink)}
-.hero p{font-size:20px;color:var(--muted);max-width:500px;margin-bottom:34px}
-.hero-actions{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
-.audience{background:var(--white);border:1px solid var(--line);border-radius:12px;box-shadow:0 30px 60px -34px rgba(23,58,38,.32);overflow:hidden}
-.aud{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:30px 32px}
-.aud+.aud{border-top:1px solid var(--line)}
-.aud h3{font-size:26px;grid-column:1/-1}
-.aud p{font-size:16px;color:var(--muted);max-width:340px}
-.aud .from{text-align:right;align-self:end;white-space:nowrap;font-size:14px;color:var(--muted);line-height:1.3}
-.aud .from b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;color:var(--pine);letter-spacing:-.02em}
-.aud-foot{padding:16px 32px;background:var(--pine-soft);font-size:15px;color:var(--pine)}
+/* ===== hero ===== */
+.hero{position:relative;background:radial-gradient(80% 70% at 78% 40%,#24497f 0%,var(--navy) 48%,var(--night) 100%);color:var(--paper);padding:150px 0 120px;overflow:hidden}
+.hero::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(184,199,222,.09) 1px,transparent 1.2px);background-size:22px 22px;mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(52px,7.4vw,104px);margin-bottom:26px}
+.hero h1 span{color:var(--blue)}
+.hero .sub{font-size:21px;color:var(--fog);margin-bottom:40px}
+.hero-actions{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+.hero-actions .textlink{color:var(--paper)}
 
-/* werk */
-.work{padding:104px 0}
-.cases{display:grid;gap:96px;margin-top:56px}
-.case{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center}
-.case.flip{grid-template-columns:1fr 1.5fr}
-.case.flip .browser{order:2}
-.browser{display:block;text-decoration:none;background:var(--white);border:1px solid var(--line);border-radius:12px;box-shadow:0 30px 60px -30px rgba(23,58,38,.35),0 2px 6px rgba(0,0,0,.04);overflow:hidden;transition:opacity .8s ease,box-shadow .4s,transform .5s cubic-bezier(.2,.7,.2,1)}
-.browser.in:hover{transform:translateY(calc(-4px * var(--m)));box-shadow:0 40px 70px -30px rgba(23,58,38,.42),0 2px 6px rgba(0,0,0,.04)}
-.browser-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--paper)}
-.browser-bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
-.browser-bar span{margin-left:12px;font-size:13px;color:var(--muted);background:var(--white);border:1px solid var(--line);border-radius:5px;padding:3px 12px}
-.browser img{width:100%;height:auto;aspect-ratio:1440/900;object-fit:cover;object-position:top}
-.case h3{font-size:34px;margin-bottom:6px}
-.case .meta{font-size:15px;color:var(--muted);margin-bottom:20px}
-.case p{margin-bottom:16px}
-.case dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:16px;margin:22px 0 26px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.case dt{color:var(--muted)}
+/* animated site-build visual */
+.build{position:relative;padding-bottom:40px}
+.modes{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:rgba(242,244,247,.08);border:1px solid rgba(242,244,247,.14);margin-bottom:18px}
+.modes button{padding:8px 18px;border-radius:999px;font-size:15px;font-weight:600;color:var(--fog);transition:background .35s,color .35s}
+.modes button.on{background:var(--paper);color:var(--navy)}
+.win{position:relative;background:var(--white);border-radius:14px;overflow:hidden;box-shadow:0 50px 90px -40px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.06)}
+.win-bar{display:flex;align-items:center;gap:7px;padding:12px 14px;background:var(--paper);border-bottom:1px solid var(--line)}
+.win-bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.url{margin-left:12px;font-size:13px;color:var(--muted);background:var(--white);border:1px solid var(--line);border-radius:6px;padding:3px 12px;min-width:150px}
+.screen{position:relative;aspect-ratio:16/10.5}
+.pg{position:absolute;inset:0;padding:5% 6%;display:grid;gap:5%;align-content:start}
+.b{opacity:0;transform:translateY(calc(14px * var(--m))) scale(calc(1 - .03 * var(--m)));transition:opacity .5s ease,transform .7s var(--ease);transition-delay:0s}
+.pg.on .b{opacity:1;transform:none;transition-delay:calc(var(--i) * 110ms + 150ms)}
+.ln{height:8px;border-radius:4px;background:var(--sand)}
+.ln.t{height:18px;background:var(--ink)}
+.ln.t2{height:18px;background:var(--ink);width:70%}
+.ln.w{background:rgba(255,255,255,.85)}
+.pill{height:22px;width:86px;border-radius:6px;background:var(--blue)}
+.dot{width:20px;height:20px;border-radius:6px;background:var(--navy)}
+.navrow{display:flex;align-items:center;gap:14px}
+.navrow .ln{width:44px;height:6px}
+.navrow .sp{flex:1}
+.navrow .pill{height:20px;width:70px}
+/* zzp onepager */
+.z-hero{display:grid;grid-template-columns:1.3fr 1fr;gap:8%;align-items:center}
+.z-hero .txt{display:grid;gap:10px}
+.photo{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 38%,#e6c4a6 0 18%,transparent 19%),radial-gradient(ellipse at 50% 100%,var(--navy-2) 0 42%,transparent 43%),var(--ice)}
+.z-rows{display:grid;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:10px}
+.z-row{display:flex;align-items:center;gap:10px}
+.z-row .ln{width:30%}
+.z-row .lead{flex:1;border-bottom:2px dotted var(--line)}
+.z-row b{width:34px;height:10px;border-radius:3px;background:var(--navy)}
+.z-form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px}
+.z-form .ln{height:26px;border-radius:6px;background:var(--paper-2)}
+.z-form .pill{height:26px}
+/* mkb multipage */
+.m-hero{border-radius:10px;padding:7% 6%;display:grid;gap:10px;background:linear-gradient(120deg,var(--navy) 0%,var(--navy-2) 60%,#3b67a3 100%)}
+.m-hero .ln.t{background:#fff;width:62%}
+.m-hero .ln.w{width:44%}
+.m-hero .pill{margin-top:6px}
+.m-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.m-card{display:grid;gap:7px}
+.m-card .img{aspect-ratio:16/10;border-radius:8px;background:var(--ice)}
+.m-card:nth-child(2) .img{background:#c9d8ee}
+.m-card:nth-child(3) .img{background:var(--sand)}
+.m-card .ln:last-child{width:60%}
+.m-blog{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.m-post{display:flex;gap:10px;align-items:center}
+.m-post .th{width:44px;height:34px;border-radius:6px;background:var(--paper-2);flex:none}
+.m-post div{flex:1;display:grid;gap:6px}
+/* phone */
+.phone{position:absolute;right:-18px;bottom:0;width:27%;aspect-ratio:9/18.5;background:var(--white);border-radius:22px;border:6px solid #050d1a;box-shadow:0 40px 70px -30px rgba(0,0,0,.75);overflow:hidden}
+.phone .pg{padding:16% 10%;gap:9%}
+.phone .navrow .pill{width:22px;height:14px;border-radius:4px;background:var(--ink)}
+.phone .ln.t{height:12px}
+.phone .ln{height:6px}
+.phone .pill{height:18px;width:60%}
 
-/* prijzen: lijst met stippellijnen, geen kaartjesrij */
-.prices{padding:104px 0;background:var(--paper-2);border-top:1px solid var(--line)}
-.price-layout{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;margin-top:48px;align-items:start}
-.sheet{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:12px 36px}
-.tier{padding:28px 0;border-bottom:1px dashed var(--line)}
-.tier:last-child{border-bottom:0}
-.tier-head{display:flex;align-items:baseline;gap:14px}
-.tier-head h3{font-size:28px;white-space:nowrap}
-.tier-head .dots{flex:1;border-bottom:2px dotted #c3b9a4;transform:translateY(-6px)}
-.tier-head .amt{font-family:var(--serif);font-size:34px;color:var(--pine);white-space:nowrap}
-.tier .scope{font-size:16px;color:var(--clay-dk);font-weight:600;margin:4px 0 8px}
-.tier p{font-size:16px;color:var(--muted)}
-.tier.pick{position:relative}
-.tier.pick .flag{display:inline-block;font-size:13px;font-weight:600;color:var(--pine);background:var(--pine-soft);border-radius:4px;padding:2px 8px;margin-left:4px;vertical-align:middle}
+/* ===== werk ===== */
+.work{padding:130px 0 140px}
+.cases{display:grid;gap:130px}
+.case{display:grid;grid-template-columns:1.7fr 1fr;gap:70px;align-items:center}
+.case.flip{grid-template-columns:1fr 1.7fr}
+.case.flip .show{order:2}
+.show{position:relative;display:block;text-decoration:none;padding-bottom:6%}
+.show .browser{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(14,33,64,.45),0 2px 6px rgba(0,0,0,.04);transition:transform .6s var(--ease),box-shadow .6s}
+.show:hover .browser{transform:translateY(calc(-6px * var(--m)));box-shadow:0 50px 90px -40px rgba(14,33,64,.55),0 2px 6px rgba(0,0,0,.04)}
+.scroller{aspect-ratio:16/10;overflow:hidden}
+.scroller img,.phone-s img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;transition:object-position 7s cubic-bezier(.45,0,.3,1)}
+.show:hover .scroller img,.show:hover .phone-s img{object-position:50% 100%}
+.show.auto .scroller img,.show.auto .phone-s img{animation:pan 22s cubic-bezier(.45,0,.3,1) infinite alternate}
+@keyframes pan{0%,8%{object-position:50% 0%}92%,100%{object-position:50% 100%}}
+.phone-s{position:absolute;right:-4%;bottom:0;width:22%;aspect-ratio:9/19;border-radius:20px;border:6px solid #0b1220;background:#fff;overflow:hidden;box-shadow:0 30px 60px -24px rgba(0,0,0,.5)}
+.case.flip .phone-s{right:auto;left:-4%}
+.cap h3{font-size:clamp(34px,3.6vw,46px);margin-bottom:10px}
+.cap p{color:var(--muted);margin-bottom:24px}
+.cap a{color:var(--navy-2)}
+.cap .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tag{font-size:14px;padding:5px 12px;border-radius:999px;background:var(--white);border:1px solid var(--line);color:var(--ink)}
 
-.host{background:var(--pine);color:#eef2ec;border-radius:10px;padding:34px 32px}
-.host h3{font-size:28px;margin-bottom:6px}
-.host>p{color:#b9c8bc;font-size:16px;margin-bottom:22px}
-.plan{padding:20px 0;border-top:1px solid rgba(255,255,255,.14)}
-.plan-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.plan-head strong{font-size:19px}
-.plan-head span{font-family:var(--serif);font-size:28px}
-.plan-head small{font-family:var(--sans);font-size:14px;color:#b9c8bc}
-.plan p{font-size:15px;color:#b9c8bc;margin-top:4px}
-.extras{margin-top:22px;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:24px 28px}
-.extras h3{font-size:22px;margin-bottom:10px}
-.extras ul{list-style:none;font-size:16px}
-.extras li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--paper-2)}
-.extras li:last-child{border-bottom:0}
-.extras li span:last-child{color:var(--pine);font-weight:600;white-space:nowrap}
-.price-foot{margin-top:28px;font-size:15px;color:var(--muted);max-width:720px}
+/* ===== prijzen ===== */
+.prices{padding:130px 0;background:var(--paper-2);border-top:1px solid var(--line)}
+.price-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:stretch}
+.site{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.grow{position:relative;height:250px;background:linear-gradient(180deg,var(--paper) 0%,var(--ice) 100%);border-bottom:1px solid var(--line);display:flex;align-items:end;justify-content:center;gap:34px;padding:0 24px 34px;overflow:hidden}
+.grow .set{display:flex;gap:6px;align-items:end}
+.sheetp{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:7px;display:grid;gap:5px;align-content:start;box-shadow:0 10px 20px -14px rgba(0,0,0,.3);transition:transform .7s var(--ease)}
+.sheetp i{display:block;height:4px;border-radius:2px;background:var(--sand)}
+.sheetp i.h{height:7px;background:var(--ink);width:70%}
+.sheetp i.c{height:8px;width:45%;background:var(--blue)}
+.sheetp i.p{height:18px;background:var(--ice)}
+.s1 .sheetp{width:70px;height:120px}
+.s2 .sheetp{width:52px;height:88px}
+.s3{display:grid!important;grid-template-columns:repeat(4,38px);gap:6px}
+.s3 .sheetp{height:52px;padding:5px;gap:4px}
+.grow .set{opacity:.35;transition:opacity .6s ease}
+.grow .set.on{opacity:1}
+.grow .set.on .sheetp{transform:translateY(calc(-6px * var(--m)))}
+.site-body{padding:30px 32px 32px;display:flex;flex-direction:column;gap:18px;flex:1}
+.site-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.site h3{font-size:36px}
+.amount{font-family:var(--display);font-size:20px;color:var(--muted)}
+.amount b{font-weight:500;font-size:40px;color:var(--navy);letter-spacing:-.03em}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:15px;padding:5px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.chips li.hl{background:var(--navy);border-color:var(--navy);color:var(--paper)}
+.note{font-size:15px;color:var(--muted);margin-top:auto}
+.plans{display:grid;gap:16px;align-content:start}
+.plan{border-radius:18px;padding:28px 30px;background:var(--white);border:1px solid var(--line);display:grid;grid-template-columns:auto 1fr auto;gap:4px 18px;align-items:center;transition:transform .5s var(--ease),box-shadow .5s}
+.plan:hover{transform:translateY(calc(-4px * var(--m)));box-shadow:0 24px 50px -28px rgba(14,33,64,.4)}
+.plan.pick{background:var(--navy);border-color:var(--navy);color:var(--paper)}
+.plan svg{grid-row:span 2;width:40px;height:40px}
+.plan h3{font-size:24px}
+.plan p{font-size:15px;color:var(--muted);grid-column:2}
+.plan.pick p{color:var(--fog)}
+.plan .pm{grid-row:1/3;grid-column:3;text-align:right;font-family:var(--display);font-size:30px;letter-spacing:-.02em;line-height:1}
+.plan .pm small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);letter-spacing:0;margin-top:4px}
+.plan.pick .pm small{color:var(--fog)}
+.plans .btw{font-size:14px;color:var(--muted);padding:0 6px}
 
-/* werkwijze: tijdlijn in weken */
-.how{padding:104px 0}
-.timeline{margin-top:52px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
-.timeline::before{content:'';position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
-.timeline .bar{position:absolute;left:0;top:9px;height:2px;background:var(--clay);width:0;transition:width 1.6s cubic-bezier(.3,.7,.2,1)}
-.timeline.in .bar{width:100%}
-.stage{position:relative;padding:40px 24px 0 0}
-.stage::before{content:'';position:absolute;top:2px;left:0;width:16px;height:16px;border-radius:50%;background:var(--paper);border:2px solid var(--pine)}
-.stage .when{font-size:14px;font-weight:600;color:var(--clay-dk)}
-.stage h3{font-size:24px;margin:6px 0 8px}
-.stage p{font-size:16px;color:var(--muted)}
+/* ===== info tabs ===== */
+.info{padding:120px 0}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.tabs{display:flex;gap:6px;padding:10px;background:var(--paper);border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{padding:12px 22px;border-radius:10px;font-weight:600;font-size:17px;color:var(--muted);white-space:nowrap;transition:background .3s,color .3s,box-shadow .3s}
+.tabs button[aria-selected="true"]{background:var(--white);color:var(--ink);box-shadow:0 1px 0 var(--line),0 6px 14px -8px rgba(0,0,0,.2)}
+.tabpane{padding:44px 44px 48px;animation:paneIn .5s ease}
+.tabpane[hidden]{display:none}
+@keyframes paneIn{from{opacity:0;transform:translateY(calc(8px * var(--m)))}to{opacity:1;transform:none}}
+.aud{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.aud-c{border-radius:14px;padding:30px;background:var(--paper);display:grid;grid-template-columns:auto 1fr;gap:6px 20px;align-items:start}
+.aud-c.dark{background:var(--navy);color:var(--paper)}
+.aud-ic{grid-row:span 3;width:58px;height:58px;border-radius:14px;background:var(--white);display:grid;place-items:center}
+.aud-c.dark .aud-ic{background:rgba(255,255,255,.1)}
+.aud-ic svg{width:30px;height:30px}
+.aud-c h3{font-size:28px}
+.aud-c p{color:var(--muted);font-size:16px}
+.aud-c.dark p{color:var(--fog)}
+.aud-c ul{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.aud-c li{font-size:14px;padding:4px 11px;border-radius:999px;background:var(--white);border:1px solid var(--line)}
+.aud-c.dark li{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.steps::before{content:'';position:absolute;left:0;right:0;top:11px;height:2px;background:var(--line)}
+.steps .bar{position:absolute;left:0;top:11px;height:2px;width:0;background:var(--blue);transition:width 1.6s cubic-bezier(.3,.7,.2,1) .2s}
+.steps.go .bar{width:100%}
+.step{position:relative;padding:44px 22px 0 0}
+.step::before{content:'';position:absolute;top:2px;left:0;width:20px;height:20px;border-radius:50%;background:var(--white);border:2px solid var(--navy);transition:background .4s}
+.steps.go .step::before{background:var(--navy)}
+.step .when{font-size:14px;font-weight:600;color:var(--blue-dk)}
+.step h3{font-size:26px;margin:6px 0 8px}
+.step p{font-size:16px;color:var(--muted)}
+.qa{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;padding:18px 36px 18px 0;font-weight:600;font-size:17px;position:relative}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:'+';position:absolute;right:4px;top:13px;font-size:24px;font-weight:400;color:var(--navy-2);transition:transform .3s}
+.qa details[open] summary::after{transform:rotate(45deg)}
+.qa details p{padding:0 0 18px;color:var(--muted);font-size:16px}
 
-/* vragen */
-.faq{padding:96px 0;background:var(--white);border-top:1px solid var(--line)}
-.faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:56px}
-details{border-bottom:1px solid var(--line)}
-details:first-child{border-top:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:600;font-size:18px;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:'';position:absolute;right:6px;top:30px;width:11px;height:11px;border-right:2px solid var(--pine);border-bottom:2px solid var(--pine);transform:rotate(45deg);transition:transform .3s}
-details[open] summary::after{transform:rotate(225deg);top:35px}
-details p{padding:0 0 22px;color:var(--muted);font-size:17px;max-width:620px}
-
-/* contact */
-.contact{padding:104px 0;background:var(--pine);color:#eef2ec}
-.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
-.contact h2{color:#fff}
-.contact .lede{color:#b9c8bc}
-.contact-direct{margin-top:30px;font-size:17px;color:#b9c8bc}
+/* ===== contact ===== */
+.contact{padding:120px 0;background:var(--navy);color:var(--paper)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.contact h2{color:#fff;margin-bottom:22px}
+.contact .sub{color:var(--fog);font-size:20px}
+.contact-direct{margin-top:26px;font-size:16px;color:var(--fog)}
 .contact-direct a{color:#fff}
-form{background:var(--white);color:var(--ink);border-radius:10px;padding:32px;display:grid;gap:16px}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form{background:var(--white);color:var(--ink);border-radius:16px;padding:30px;display:grid;gap:14px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 label{display:grid;gap:6px;font-size:15px;font-weight:600}
-input,select,textarea{font:inherit;font-size:16px;font-weight:400;border:1px solid var(--line);background:var(--paper);border-radius:6px;padding:12px 14px;color:var(--ink);transition:border-color .2s,background .2s}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pine);background:#fff}
-textarea{min-height:110px;resize:vertical}
-form .btn{justify-content:center;border:0;cursor:pointer;font-family:var(--sans)}
-.form-note{font-size:14px;color:var(--muted);text-align:center}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:12px 14px;color:var(--ink);transition:border-color .2s,background .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy-2);background:#fff}
+textarea{min-height:100px;resize:vertical}
+form .btn{justify-content:center;border:0;font-family:var(--sans)}
 
-footer{background:#10291b;color:#9fb3a5;font-size:15px;padding:36px 0}
+footer{background:var(--night);color:#93a3bd;font-size:15px;padding:34px 0}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer a{color:#d7e2d9;text-decoration:none}
+footer a{color:#d5deec;text-decoration:none}
 
-@media (max-width:960px){
-  .hero-grid,.case,.case.flip,.price-layout,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:44px}
-  .case.flip .browser{order:0}
-  .cases{gap:72px}
-  .timeline{grid-template-columns:1fr 1fr;row-gap:40px}
-  .timeline::before,.timeline .bar{display:none}
+@media (max-width:980px){
+  .hero{padding:120px 0 90px}
+  .hero-grid,.case,.case.flip,.contact-grid,.price-grid{grid-template-columns:1fr;gap:48px}
+  .price-grid{gap:24px}
+  .case.flip .show{order:0}
+  .aud,.qa{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:32px}
+  .steps::before,.steps .bar{display:none}
+  .cases{gap:100px}
+  .phone{right:-6px}
 }
 @media (max-width:760px){
   body{font-size:17px}
-  .nav-links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 24px 20px}
+  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line);padding:8px 24px 20px}
   .nav-links.open{display:flex}
-  .nav-links a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav-links a{padding:14px 0;border-bottom:1px solid var(--line);opacity:1}
   .nav-links a.cta{margin-top:12px;text-align:center;border:0}
   .burger{display:block}
-  .hero{padding:40px 0 72px}
-  .aud{padding:24px 22px}.aud-foot{padding:14px 22px}
-  .sheet,.host{padding-left:22px;padding-right:22px}
-  .tier-head{flex-wrap:wrap}.tier-head .dots{display:none}.tier-head .amt{width:100%;font-size:30px}
-  .timeline{grid-template-columns:1fr}
+  header.open{background:var(--paper);color:var(--ink)}
+  .tabpane{padding:28px 20px 32px}
+  .aud-c{padding:22px;grid-template-columns:1fr}
+  .aud-ic{grid-row:auto}
+  .steps{grid-template-columns:1fr}
   .row2{grid-template-columns:1fr}
+  .phone-s{width:26%;border-width:4px;border-radius:14px}
+  .z-form{grid-template-columns:1fr 1fr}
+  .z-form .pill{display:none}
+  .grow{gap:16px;height:200px;padding-bottom:26px}
+  .s1 .sheetp{width:48px;height:84px}
+  .s2 .sheetp{width:34px;height:60px}
+  .s2 .sheetp:nth-child(3){display:none}
+  .s3{grid-template-columns:repeat(3,26px)}
+  .s3 .sheetp{height:38px;padding:4px}
+  .s3 .sheetp:nth-child(n+7){display:none}
+  .site-body,.plan{padding:24px 22px}
+  .plan{grid-template-columns:1fr auto}
+  .plan svg{display:none}
+  .plan p{grid-column:1}
+  .plan .pm{grid-column:2}
 }
 </style>
 </head>
@@ -196,16 +301,16 @@ footer a{color:#d7e2d9;text-decoration:none}
 <header id="top">
   <div class="wrap nav">
     <a href="#" class="logo" aria-label="Axon, naar boven">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#173a26"/><path d="M8 24 16 7l8 17" fill="none" stroke="#f5f1e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="19" r="2.4" fill="#c4552f"/></svg>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#78a2dc"/><path d="M8 24 16 7l8 17" fill="none" stroke="#0e2140" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="19" r="2.4" fill="#0e2140"/></svg>
       Axon
     </a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="nav-links" id="menu">
       <a href="#werk">Werk</a>
       <a href="#prijzen">Prijzen</a>
-      <a href="#werkwijze">Werkwijze</a>
-      <a href="#vragen">Vragen</a>
-      <a href="#contact" class="cta">Offerte aanvragen</a>
+      <a href="#proces" data-tab="proces">Proces</a>
+      <a href="#vragen" data-tab="vragen">Vragen</a>
+      <a href="#contact" class="cta">Offerte</a>
     </nav>
   </div>
 </header>
@@ -214,65 +319,104 @@ footer a{color:#d7e2d9;text-decoration:none}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1 class="rv">Een website laten maken voor een vaste prijs.</h1>
-      <p class="rv">Axon bouwt websites voor zzp'ers en het mkb. De bouw betaal je één keer, de hosting per maand. Na twee weken staat je site meestal online, op jouw naam.</p>
+      <h1 class="rv">Websites voor <span>zzp en mkb.</span></h1>
+      <p class="sub rv">Vanaf €199. In twee weken online.</p>
       <div class="hero-actions rv">
         <a href="#contact" class="btn">Vraag een offerte aan <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
-        <a href="#prijzen" class="textlink">Bekijk de prijzen</a>
+        <a href="#werk" class="textlink">Bekijk werk</a>
       </div>
     </div>
-    <div class="audience rv">
-      <div class="aud">
-        <h3>Als zzp'er</h3>
-        <p>Eén pagina met wat je doet, je tarieven en een contactformulier. Je Google Bedrijfsprofiel zetten we meteen goed.</p>
-        <div class="from">bouw vanaf<b>€695</b></div>
+
+    <div class="build rv" id="build">
+      <div class="modes" role="group" aria-label="Soort website">
+        <button class="on" data-mode="zzp" aria-pressed="true">Zzp'er</button>
+        <button data-mode="mkb" aria-pressed="false">Mkb</button>
       </div>
-      <div class="aud">
-        <h3>Als mkb-bedrijf</h3>
-        <p>Een pagina per dienst of vestiging, een blog als je die wilt en elke maand ruimte voor kleine aanpassingen.</p>
-        <div class="from">bouw vanaf<b>€1.295</b></div>
+      <div class="win" aria-hidden="true">
+        <div class="win-bar"><i></i><i></i><i></i><span class="url" id="url">jouwnaam.nl</span></div>
+        <div class="screen">
+          <div class="pg on" data-pg="zzp">
+            <div class="b navrow" style="--i:0"><span class="dot"></span><span class="sp"></span><span class="ln"></span><span class="ln"></span><span class="ln"></span><span class="pill"></span></div>
+            <div class="z-hero">
+              <div class="txt"><span class="b ln t" style="--i:1"></span><span class="b ln t2" style="--i:2"></span><span class="b ln" style="--i:3;width:90%"></span><span class="b ln" style="--i:3;width:75%"></span><span class="b pill" style="--i:4;margin-top:6px"></span></div>
+              <span class="b photo" style="--i:3"></span>
+            </div>
+            <div class="b z-rows" style="--i:5">
+              <div class="z-row"><span class="ln"></span><span class="lead"></span><b></b></div>
+              <div class="z-row"><span class="ln"></span><span class="lead"></span><b></b></div>
+              <div class="z-row"><span class="ln"></span><span class="lead"></span><b></b></div>
+            </div>
+            <div class="b z-form" style="--i:6"><span class="ln"></span><span class="ln"></span><span class="pill"></span></div>
+          </div>
+          <div class="pg" data-pg="mkb">
+            <div class="b navrow" style="--i:0"><span class="dot"></span><span class="sp"></span><span class="ln"></span><span class="ln"></span><span class="ln"></span><span class="ln"></span><span class="ln"></span><span class="pill"></span></div>
+            <div class="b m-hero" style="--i:1"><span class="ln t"></span><span class="ln w"></span><span class="pill"></span></div>
+            <div class="m-cards">
+              <div class="b m-card" style="--i:2"><span class="img"></span><span class="ln"></span><span class="ln"></span></div>
+              <div class="b m-card" style="--i:3"><span class="img"></span><span class="ln"></span><span class="ln"></span></div>
+              <div class="b m-card" style="--i:4"><span class="img"></span><span class="ln"></span><span class="ln"></span></div>
+            </div>
+            <div class="m-blog">
+              <div class="b m-post" style="--i:5"><span class="th"></span><div><span class="ln"></span><span class="ln" style="width:60%"></span></div></div>
+              <div class="b m-post" style="--i:6"><span class="th"></span><div><span class="ln"></span><span class="ln" style="width:60%"></span></div></div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="aud-foot">Hosting vanaf €25 per maand, per maand opzegbaar. Prijzen excl. btw.</div>
+      <div class="phone" aria-hidden="true">
+        <div class="pg on" data-pg="zzp">
+          <div class="b navrow" style="--i:2"><span class="dot"></span><span class="sp"></span><span class="pill"></span></div>
+          <span class="b ln t" style="--i:3"></span>
+          <span class="b ln" style="--i:4"></span>
+          <span class="b photo" style="--i:5;width:70%;justify-self:center"></span>
+          <span class="b pill" style="--i:6"></span>
+        </div>
+        <div class="pg" data-pg="mkb">
+          <div class="b navrow" style="--i:2"><span class="dot"></span><span class="sp"></span><span class="pill"></span></div>
+          <div class="b m-hero" style="--i:3;padding:14% 10%"><span class="ln t" style="width:80%"></span><span class="ln w"></span></div>
+          <div class="b m-card" style="--i:4"><span class="img"></span><span class="ln"></span></div>
+          <div class="b m-card" style="--i:5"><span class="img" style="background:#c9d8ee"></span><span class="ln"></span></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="work" id="werk">
   <div class="wrap">
-    <h2 class="rv">Werk</h2>
+    <div class="sec-head">
+      <h2 class="rv">Werk</h2>
+      <p class="rv hover-hint">Ga met je muis over een site om erdoorheen te scrollen.</p>
+    </div>
     <div class="cases">
       <div class="case">
-        <a class="browser rv" href="https://mentinkopmaat.nl" target="_blank" rel="noopener" aria-label="Naar mentinkopmaat.nl">
-          <div class="browser-bar"><i></i><i></i><i></i><span>mentinkopmaat.nl</span></div>
-          <img src="werk-mentink.webp" alt="Homepage van Mentink op Maat" loading="lazy" width="1440" height="900">
+        <a class="show rv" href="https://mentinkopmaat.nl" target="_blank" rel="noopener" aria-label="Open mentinkopmaat.nl">
+          <div class="browser">
+            <div class="win-bar"><i></i><i></i><i></i><span class="url">mentinkopmaat.nl</span></div>
+            <div class="scroller"><img src="werk-mentink-lang.webp" alt="De website van Mentink op Maat" loading="lazy" width="1200" height="2400"></div>
+          </div>
+          <div class="phone-s"><img src="werk-mentink-mob.webp" alt="" loading="lazy" width="360" height="1938"></div>
         </a>
-        <div class="rv">
+        <div class="cap rv">
           <h3>Mentink op Maat</h3>
-          <p class="meta">Boekhouder in Amsterdam en Hoofddorp</p>
-          <p>Job Mentink doet de boekhouding voor zzp'ers en kleine bedrijven. Op zijn site zie je direct de pakketten met maandprijs, zijn uurtarief en hoe je hem bereikt.</p>
-          <dl>
-            <dt>Pagina's</dt><dd>Onepager met diensten, tarieven en vragen</dd>
-            <dt>Contact</dt><dd>Formulier rechtstreeks naar zijn mailbox</dd>
-            <dt>Gemaakt</dt><dd>Ontwerp en bouw door Axon, 2026</dd>
-          </dl>
-          <a class="textlink" href="https://mentinkopmaat.nl" target="_blank" rel="noopener">Bekijk mentinkopmaat.nl</a>
+          <p>Boekhouder in Amsterdam en Hoofddorp.</p>
+          <div class="tags"><span class="tag">Onepager</span><span class="tag">Tarieven</span><span class="tag">Contactformulier</span></div>
+          <a class="textlink" href="https://mentinkopmaat.nl" target="_blank" rel="noopener">mentinkopmaat.nl</a>
         </div>
       </div>
       <div class="case flip">
-        <a class="browser rv" href="https://legrandservice.nl" target="_blank" rel="noopener" aria-label="Naar legrandservice.nl">
-          <div class="browser-bar"><i></i><i></i><i></i><span>legrandservice.nl</span></div>
-          <img src="werk-legrand.webp" alt="Homepage van Le Grand Service met de prijscalculator" loading="lazy" width="1440" height="900">
+        <a class="show rv" href="https://legrandservice.nl" target="_blank" rel="noopener" aria-label="Open legrandservice.nl">
+          <div class="browser">
+            <div class="win-bar"><i></i><i></i><i></i><span class="url">legrandservice.nl</span></div>
+            <div class="scroller"><img src="werk-legrand-lang.webp" alt="De website van Le Grand Service" loading="lazy" width="1200" height="3416"></div>
+          </div>
+          <div class="phone-s"><img src="werk-legrand-mob.webp" alt="" loading="lazy" width="360" height="1938"></div>
         </a>
-        <div class="rv">
+        <div class="cap rv">
           <h3>Le Grand Service</h3>
-          <p class="meta">Taxi van en naar Schiphol</p>
-          <p>Een taxibedrijf dat met vaste prijzen werkt. Bezoekers vullen een ophaaladres en bestemming in en zien meteen wat de rit kost. Daarna reserveren ze via WhatsApp of bellen ze.</p>
-          <dl>
-            <dt>Pagina's</dt><dd>Homepage met prijscalculator, diensten en vluchtinfo</dd>
-            <dt>Talen</dt><dd>Nederlands en Engels</dd>
-            <dt>Gemaakt</dt><dd>Ontwerp en bouw door Axon, 2026</dd>
-          </dl>
-          <a class="textlink" href="https://legrandservice.nl" target="_blank" rel="noopener">Bekijk legrandservice.nl</a>
+          <p>Taxi van en naar Schiphol.</p>
+          <div class="tags"><span class="tag">Prijscalculator</span><span class="tag">NL en EN</span><span class="tag">WhatsApp</span></div>
+          <a class="textlink" href="https://legrandservice.nl" target="_blank" rel="noopener">legrandservice.nl</a>
         </div>
       </div>
     </div>
@@ -281,83 +425,106 @@ footer a{color:#d7e2d9;text-decoration:none}
 
 <section class="prices" id="prijzen">
   <div class="wrap">
-    <h2 class="rv">Prijzen</h2>
-    <p class="lede rv">De bouw betaal je één keer. De prijs hangt af van hoe groot je site wordt. Daarna kies je een hostingplan per maand.</p>
-    <div class="price-layout">
-      <div class="sheet rv">
-        <div class="tier">
-          <div class="tier-head"><h3>Start</h3><span class="dots"></span><span class="amt">€695</span></div>
-          <p class="scope">Onepager, tot 5 blokken</p>
-          <p>Eén pagina met wie je bent, wat je doet, je prijzen en een contactformulier. Inclusief Google Bedrijfsprofiel, basis-SEO en één feedbackronde. Past bij de meeste zzp'ers.</p>
-        </div>
-        <div class="tier pick">
-          <div class="tier-head"><h3>Basis <span class="flag">past bij de meeste bedrijven</span></h3><span class="dots"></span><span class="amt">€1.295</span></div>
-          <p class="scope">Tot 5 pagina's</p>
-          <p>Een eigen pagina per dienst, ontwerp in je eigen huisstijl, SEO per pagina, bezoekersstatistieken zonder cookiebanner en twee feedbackrondes.</p>
-        </div>
-        <div class="tier">
-          <div class="tier-head"><h3>Groei</h3><span class="dots"></span><span class="amt">€2.195</span></div>
-          <p class="scope">Tot 10 pagina's</p>
-          <p>Voor bedrijven met meer diensten of locaties. Met blog of nieuwspagina, controle van je teksten en extra werk aan snelheid en vindbaarheid.</p>
-        </div>
-      </div>
-      <div class="rv">
-        <div class="host">
-          <h3>Hosting</h3>
-          <p>Per maand, opzegbaar per maand.</p>
-          <div class="plan">
-            <div class="plan-head"><strong>Hosting</strong><span>€25 <small>/mnd</small></span></div>
-            <p>Hosting, SSL, .nl-domein, dagelijkse back-ups en monitoring.</p>
+    <div class="sec-head">
+      <h2 class="rv">Prijzen</h2>
+      <p class="rv">Eén keer voor de site, daarna een klein bedrag per maand.</p>
+    </div>
+    <div class="price-grid">
+      <article class="site rv">
+        <div class="grow" id="grow" aria-hidden="true">
+          <div class="set s1 on"><div class="sheetp"><i class="h"></i><i></i><i class="p"></i><i></i><i class="c"></i><i></i><i class="p"></i><i class="c"></i></div></div>
+          <div class="set s2">
+            <div class="sheetp"><i class="h"></i><i></i><i class="p"></i><i class="c"></i></div>
+            <div class="sheetp"><i class="h"></i><i></i><i></i><i class="p"></i></div>
+            <div class="sheetp"><i class="h"></i><i></i><i></i><i class="c"></i></div>
           </div>
-          <div class="plan">
-            <div class="plan-head"><strong>Hosting en onderhoud</strong><span>€45 <small>/mnd</small></span></div>
-            <p>Alles van Hosting, plus 30 minuten aanpassingen per maand en voorrang bij vragen.</p>
+          <div class="set s3">
+            <div class="sheetp"><i class="h"></i><i></i><i></i></div><div class="sheetp"><i class="h"></i><i></i><i></i></div><div class="sheetp"><i class="h"></i><i class="p"></i></div><div class="sheetp"><i class="h"></i><i></i><i></i></div>
+            <div class="sheetp"><i class="h"></i><i></i><i></i></div><div class="sheetp"><i class="h"></i><i class="c"></i></div><div class="sheetp"><i class="h"></i><i></i><i></i></div><div class="sheetp"><i class="h"></i><i></i><i></i></div>
           </div>
         </div>
-        <div class="extras">
-          <h3>Extra's</h3>
-          <ul>
-            <li><span>Extra pagina</span><span>€95</span></li>
-            <li><span>Blog toevoegen</span><span>€195</span></li>
-            <li><span>Teksten schrijven</span><span>€95 per pagina</span></li>
-            <li><span>Tweede taal</span><span>€195</span></li>
-            <li><span>Zakelijk e-mailadres</span><span>€49 eenmalig</span></li>
-            <li><span>Overig werk</span><span>€65 per uur</span></li>
+        <div class="site-body">
+          <div class="site-top">
+            <h3>Website</h3>
+            <span class="amount">vanaf <b>€199</b></span>
+          </div>
+          <ul class="chips">
+            <li>Eigen ontwerp</li><li>Werkt op mobiel</li><li>Contactformulier</li><li class="hl">SEO en GEO</li><li>Op jouw naam</li>
           </ul>
+          <p class="note">Meer pagina's of extra's maken het iets meer. Je weet vooraf altijd de prijs.</p>
         </div>
+      </article>
+
+      <div class="plans">
+        <article class="plan rv">
+          <svg viewBox="0 0 40 40" fill="none" stroke="#1b3a68" stroke-width="2" aria-hidden="true"><rect x="6" y="8" width="28" height="10" rx="3"/><rect x="6" y="22" width="28" height="10" rx="3"/><circle cx="12" cy="13" r="1.4" fill="#78a2dc" stroke="none"/><circle cx="12" cy="27" r="1.4" fill="#78a2dc" stroke="none"/></svg>
+          <h3>Hosting</h3>
+          <p>Domein, SSL en back-ups.</p>
+          <div class="pm">€14,99<small>per maand</small></div>
+        </article>
+        <article class="plan pick rv">
+          <svg viewBox="0 0 40 40" fill="none" stroke="#78a2dc" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="8" width="28" height="10" rx="3"/><rect x="6" y="22" width="16" height="10" rx="3"/><path d="M27 27l3 3 6-7"/></svg>
+          <h3>Hosting en service</h3>
+          <p>Plus updates, kleine aanpassingen en SEO bijhouden.</p>
+          <div class="pm">€19,99<small>per maand</small></div>
+        </article>
+        <p class="btw rv">Maandelijks opzegbaar. Prijzen excl. btw.</p>
       </div>
     </div>
-    <p class="price-foot rv">Alle prijzen zijn exclusief btw. Een webshop of iets dat hier niet tussen staat? Stuur een bericht, dan krijg je binnen twee werkdagen een vaste prijs.</p>
   </div>
 </section>
 
-<section class="how" id="werkwijze">
+<section class="info" id="info">
+  <span id="proces"></span><span id="vragen"></span>
   <div class="wrap">
-    <h2 class="rv">Zo gaat het</h2>
-    <p class="lede rv">Van eerste gesprek tot live staan duurt meestal twee weken. Je hebt de hele tijd met dezelfde persoon te maken.</p>
-    <div class="timeline rv" id="timeline">
-      <span class="bar"></span>
-      <div class="stage"><span class="when">Dag 1</span><h3>Kennismaken</h3><p>We bellen of spreken af. Jij vertelt wat je doet en wie je klanten zijn. Je krijgt een vaste prijs op papier.</p></div>
-      <div class="stage"><span class="when">Week 1</span><h3>Ontwerp</h3><p>Je ziet een eerste versie in je browser en geeft feedback. Teksten en foto's lever je aan, of ik help je ermee.</p></div>
-      <div class="stage"><span class="when">Week 2</span><h3>Bouwen</h3><p>De site wordt afgemaakt, getest op telefoon en computer en klaargezet voor Google.</p></div>
-      <div class="stage"><span class="when">Daarna</span><h3>Live en bijhouden</h3><p>Je site gaat online op je eigen domein. Wil je later iets veranderen, dan stuur je een mail.</p></div>
-    </div>
-  </div>
-</section>
+    <div class="panel rv">
+      <div class="tabs" role="tablist" aria-label="Meer over Axon">
+        <button role="tab" id="t-wie" aria-controls="p-wie" aria-selected="true">Voor wie</button>
+        <button role="tab" id="t-proces" aria-controls="p-proces" aria-selected="false" tabindex="-1">Proces</button>
+        <button role="tab" id="t-vragen" aria-controls="p-vragen" aria-selected="false" tabindex="-1">Vragen</button>
+      </div>
 
-<section class="faq" id="vragen">
-  <div class="wrap faq-grid">
-    <div class="rv">
-      <h2>Vragen</h2>
-      <p class="lede">Staat je vraag er niet bij? <a class="textlink" href="#contact">Stuur een bericht.</a></p>
-    </div>
-    <div class="rv">
-      <details><summary>Is de website daarna van mij?</summary><p>Ja. Je betaalt de bouw één keer en de site en het domein staan op jouw naam. Stop je met de hosting, dan krijg je alle bestanden mee.</p></details>
-      <details><summary>Moet ik hosting bij Axon afnemen?</summary><p>Nee, maar het is wel het makkelijkst. Dan regel ik updates, back-ups en het domein en hoef jij nergens naar om te kijken. Hosting is per maand opzegbaar.</p></details>
-      <details><summary>Wat als ik nog geen teksten of foto's heb?</summary><p>Geen probleem. Ik kan de teksten schrijven op basis van een gesprek (€95 per pagina) en we kijken samen welke foto's je al hebt of welke stockfoto's passen.</p></details>
-      <details><summary>Word ik gevonden op Google?</summary><p>Elke site wordt technisch goed opgezet voor Google, met een sitemap, nette titels en je Google Bedrijfsprofiel. Hoe hoog je komt, hangt ook af van je branche en regio. Dat bespreken we vooraf.</p></details>
-      <details><summary>Kan ik zelf dingen aanpassen?</summary><p>Kleine wijzigingen zitten in het plan Hosting en onderhoud. Wil je zelf regelmatig berichten plaatsen, dan bouw ik er een blog bij die je zelf kunt vullen.</p></details>
-      <details><summary>Hoe betaal ik?</summary><p>De helft bij de start en de helft als de site live staat. Hosting betaal je per maand of per jaar.</p></details>
+      <div class="tabpane" role="tabpanel" id="p-wie" aria-labelledby="t-wie">
+        <div class="aud">
+          <div class="aud-c">
+            <span class="aud-ic"><svg viewBox="0 0 30 30" fill="none" stroke="#1b3a68" stroke-width="2" stroke-linecap="round"><circle cx="15" cy="10" r="5"/><path d="M5 26c1.5-5.5 5.5-8 10-8s8.5 2.5 10 8"/></svg></span>
+            <h3>Zzp'er</h3>
+            <p>Snel online met één sterke pagina.</p>
+            <ul><li>Live in twee weken</li><li>Bedrijfsprofiel op Google</li><li>KvK en btw erop</li></ul>
+          </div>
+          <div class="aud-c dark">
+            <span class="aud-ic"><svg viewBox="0 0 30 30" fill="none" stroke="#78a2dc" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="11" r="4"/><circle cx="21" cy="11" r="4"/><path d="M3 25c1-4 4-6.5 7-6.5s6 2.5 7 6.5M14 25c1-4 4-6.5 7-6.5s6 2.5 7 6.5"/></svg></span>
+            <h3>Mkb</h3>
+            <p>Een site die meegroeit met je bedrijf.</p>
+            <ul><li>Pagina per dienst</li><li>Blog die je zelf vult</li><li>Maandelijks onderhoud</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpane" role="tabpanel" id="p-proces" aria-labelledby="t-proces" hidden>
+        <div class="steps" id="steps">
+          <span class="bar"></span>
+          <div class="step"><span class="when">Dag 1</span><h3>Kennismaken</h3><p>Kort gesprek en een vaste prijs.</p></div>
+          <div class="step"><span class="when">Week 1</span><h3>Ontwerp</h3><p>Eerste versie, jij geeft feedback.</p></div>
+          <div class="step"><span class="when">Week 2</span><h3>Bouwen</h3><p>Testen op telefoon, klaar voor Google.</p></div>
+          <div class="step"><span class="when">Daarna</span><h3>Live</h3><p>Op je eigen domein. Wijziging? Stuur een mail.</p></div>
+        </div>
+      </div>
+
+      <div class="tabpane" role="tabpanel" id="p-vragen" aria-labelledby="t-vragen" hidden>
+        <div class="qa">
+          <div>
+            <details><summary>Is de site van mij?</summary><p>Ja. Site en domein staan op jouw naam, ook als je stopt met hosting.</p></details>
+            <details><summary>Wat zijn SEO en GEO?</summary><p>SEO zorgt dat Google je vindt. GEO zorgt dat AI-zoekers als ChatGPT je noemen.</p></details>
+            <details><summary>Ik heb geen teksten of foto's.</summary><p>Geen probleem. Na een kort gesprek schrijf ik ze voor je.</p></details>
+          </div>
+          <div>
+            <details><summary>Moet ik hosting bij Axon nemen?</summary><p>Nee. Wel makkelijk: dan regel ik updates, back-ups en je domein.</p></details>
+            <details><summary>Kan ik later iets laten aanpassen?</summary><p>Ja. Met hosting en service zitten kleine wijzigingen erbij.</p></details>
+            <details><summary>Hoe betaal ik?</summary><p>De helft bij de start, de helft als de site live staat.</p></details>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -366,7 +533,7 @@ footer a{color:#d7e2d9;text-decoration:none}
   <div class="wrap contact-grid">
     <div class="rv">
       <h2>Vraag een offerte aan</h2>
-      <p class="lede">Vertel kort wat je doet en wat je zoekt. Je krijgt binnen twee werkdagen antwoord met een vaste prijs.</p>
+      <p class="sub">Binnen twee werkdagen een vaste prijs.</p>
       <p class="contact-direct">Liever mailen? <a href="mailto:EMAIL_INVULLEN">EMAIL_INVULLEN</a></p>
     </div>
     <!-- TODO: echte FormSubmit-hash of e-mailadres invullen voor livegang -->
@@ -378,21 +545,16 @@ footer a{color:#d7e2d9;text-decoration:none}
         <label>Naam<input name="naam" required autocomplete="name"></label>
         <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
       </div>
-      <div class="row2">
-        <label>Bedrijf<input name="bedrijf" autocomplete="organization"></label>
-        <label>Pakket
-          <select name="pakket">
-            <option>Weet ik nog niet</option>
-            <option>Start (€695)</option>
-            <option>Basis (€1.295)</option>
-            <option>Groei (€2.195)</option>
-            <option>Iets anders</option>
-          </select>
-        </label>
-      </div>
-      <label>Wat doe je en wat zoek je?<textarea name="bericht" required></textarea></label>
+      <label>Wat zoek je?
+        <select name="soort">
+          <option>Weet ik nog niet</option>
+          <option>Een kleine site (één pagina)</option>
+          <option>Een grotere site</option>
+          <option>Iets anders</option>
+        </select>
+      </label>
+      <label>Wat doe je?<textarea name="bericht" required></textarea></label>
       <button class="btn" type="submit">Verstuur aanvraag</button>
-      <p class="form-note">Je gegevens worden alleen gebruikt om je aanvraag te beantwoorden.</p>
     </form>
   </div>
 </section>
@@ -407,12 +569,60 @@ footer a{color:#d7e2d9;text-decoration:none}
 
 <script>
 const hdr=document.getElementById('top');
-addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+const onScroll=()=>hdr.classList.toggle('scrolled',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
 const burger=document.getElementById('burger'),menu=document.getElementById('menu');
-burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.textContent=o?'Sluiten':'Menu';});
-menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='Menu';}));
+const closeMenu=()=>{menu.classList.remove('open');hdr.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='Menu';};
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');hdr.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.textContent=o?'Sluiten':'Menu';});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* reveal */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.parentElement.querySelectorAll(':scope > .rv').length>1?[...el.parentElement.children].indexOf(el)*70:0)+'ms';io.observe(el);});
+document.querySelectorAll('.rv').forEach(el=>{const sib=[...el.parentElement.children].filter(c=>c.classList.contains('rv'));if(sib.length>1)el.style.transitionDelay=sib.indexOf(el)*90+'ms';io.observe(el);});
+
+/* hero build: switch zzp / mkb, auto-cycle until the visitor picks one */
+const build=document.getElementById('build'),url=document.getElementById('url');
+const urls={zzp:'jouwnaam.nl',mkb:'jouwbedrijf.nl'};
+let mode='zzp',auto=true;
+function setMode(m){
+  if(m===mode)return;mode=m;
+  build.querySelectorAll('.modes button').forEach(b=>{const on=b.dataset.mode===m;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+  build.querySelectorAll('.pg').forEach(p=>p.classList.remove('on'));
+  url.textContent=urls[m];
+  setTimeout(()=>build.querySelectorAll('.pg[data-pg="'+m+'"]').forEach(p=>p.classList.add('on')),350);
+}
+build.querySelectorAll('.modes button').forEach(b=>b.addEventListener('click',()=>{auto=false;setMode(b.dataset.mode);}));
+setInterval(()=>{if(auto&&!document.hidden)setMode(mode==='zzp'?'mkb':'zzp');},5200);
+build.querySelectorAll('.pg.on').forEach(p=>p.classList.remove('on'));
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){setTimeout(()=>build.querySelectorAll('.pg[data-pg="zzp"]').forEach(p=>p.classList.add('on')),300);o.disconnect();}}).observe(build);
+
+/* prices: the site grows from one page to many, on a slow loop */
+const sets=[...document.querySelectorAll('#grow .set')];let gi=0;
+setInterval(()=>{if(document.hidden)return;sets[gi].classList.remove('on');gi=(gi+1)%sets.length;sets[gi].classList.add('on');},2200);
+
+/* work: slow auto-scroll on touch screens without hover (not with reduced motion) */
+if(!reduce&&!matchMedia('(hover: hover)').matches){
+  const so=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('auto',e.isIntersecting)),{threshold:.4});
+  document.querySelectorAll('.show').forEach(s=>so.observe(s));
+}
+
+/* tabs */
+const tabs=[...document.querySelectorAll('[role="tab"]')];
+const steps=document.getElementById('steps');
+function openTab(id,focus){
+  tabs.forEach(t=>{const on=t.id==='t-'+id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on;if(on&&focus)t.focus();});
+  steps.classList.remove('go');
+  if(id==='proces')requestAnimationFrame(()=>requestAnimationFrame(()=>steps.classList.add('go')));
+}
+tabs.forEach((t,i)=>{
+  t.addEventListener('click',()=>openTab(t.id.slice(2)));
+  t.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();openTab(tabs[(i+d+tabs.length)%tabs.length].id.slice(2),true);}});
+});
+document.querySelectorAll('[data-tab]').forEach(a=>a.addEventListener('click',()=>openTab(a.dataset.tab)));
+if(['#proces','#vragen'].includes(location.hash))openTab(location.hash.slice(1));
 </script>
 </body>
 </html>
