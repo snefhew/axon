@@ -1,16 +1,8 @@
-# Axon Automatiseringen
+# Axon
 
-Schoolproject: concept voor AI-chatbots op maat voor het mkb. [Demo](https://snefhew.github.io/axon/)
+Websites en hosting voor zzp'ers en kleine bedrijven.
 
-## Stack
+- Statische HTML, geen build-stap
+- Lokaal bekijken: `python -m http.server 4310`
 
-- Statische HTML en JavaScript, GitHub Pages
-- Claude API (Haiku) via een Cloudflare Worker als proxy
-
-## Opzet
-
-```
-browser -> Cloudflare Worker (API-sleutel) -> Claude API
-```
-
-Vier chatbots, één per branche, elk met een eigen systeemprompt. De demo is verlopen: de koppeling is verwijderd en de chat reageert niet meer.
+Voor livegang nog invullen: e-mailadres/FormSubmit in het contactformulier, KvK- en btw-nummer in de footer, eigen domein.
