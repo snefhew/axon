@@ -72,7 +72,7 @@ header.scrolled{background:rgba(242,244,247,.92);backdrop-filter:blur(12px);bord
 .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
 .hero h1{font-size:clamp(52px,7.4vw,104px);margin-bottom:26px}
 .hero h1 span{color:var(--blue)}
-.hero .sub{font-size:21px;color:var(--fog);margin-bottom:40px}
+.hero .sub{font-size:21px;color:var(--fog);margin-bottom:40px;max-width:470px}
 .hero-actions{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
 .hero-actions .textlink{color:var(--paper)}
 
@@ -102,7 +102,16 @@ header.scrolled{background:rgba(242,244,247,.92);backdrop-filter:blur(12px);bord
 /* zzp onepager */
 .z-hero{display:grid;grid-template-columns:1.3fr 1fr;gap:8%;align-items:center}
 .z-hero .txt{display:grid;gap:10px}
-.photo{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 38%,#e6c4a6 0 18%,transparent 19%),radial-gradient(ellipse at 50% 100%,var(--navy-2) 0 42%,transparent 43%),var(--ice)}
+.photo{aspect-ratio:4/5;border-radius:14px;background:radial-gradient(circle at 50% 37%,#ebcbae 0 14%,transparent 14.6%),radial-gradient(ellipse 42% 34% at 50% 100%,var(--navy-2) 0 98%,transparent 100%),linear-gradient(165deg,#e3ebf6 0%,#b7cbe8 100%);box-shadow:inset 0 0 0 1px rgba(14,33,64,.06)}
+/* floating detail cards on the hero visual */
+.float{position:absolute;z-index:3;background:var(--white);color:var(--ink);border-radius:12px;padding:11px 16px 11px 12px;display:flex;gap:11px;align-items:center;box-shadow:0 26px 44px -18px rgba(0,0,0,.6),0 0 0 1px rgba(14,33,64,.05);font-size:14px;line-height:1.3;opacity:0;transform:translateY(calc(12px * var(--m)));transition:opacity .6s ease,transform .8s var(--ease);pointer-events:none}
+.float.pop{opacity:1;transform:none}
+.float .ic{width:34px;height:34px;border-radius:9px;background:var(--ice);display:grid;place-items:center;flex:none}
+.float .ic svg{width:18px;height:18px}
+.float b{display:block;font-weight:600}
+.float span{color:var(--muted);font-size:13px}
+.f-mail{left:-34px;top:44%}
+.f-seo{left:12%;bottom:6px;transition-delay:.25s}
 .z-rows{display:grid;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:10px}
 .z-row{display:flex;align-items:center;gap:10px}
 .z-row .ln{width:30%}
@@ -150,18 +159,28 @@ header.scrolled{background:rgba(242,244,247,.92);backdrop-filter:blur(12px);bord
 @keyframes pan{0%,8%{object-position:50% 0%}92%,100%{object-position:50% 100%}}
 .phone-s{position:absolute;right:-4%;bottom:0;width:22%;aspect-ratio:9/19;border-radius:20px;border:6px solid #0b1220;background:#fff;overflow:hidden;box-shadow:0 30px 60px -24px rgba(0,0,0,.5)}
 .case.flip .phone-s{right:auto;left:-4%}
-.cap h3{font-size:clamp(34px,3.6vw,46px);margin-bottom:10px}
-.cap p{color:var(--muted);margin-bottom:24px}
+.cap h3{font-size:clamp(34px,3.6vw,46px);margin-bottom:8px}
+.cap .meta{font-size:15px;color:var(--blue-dk);font-weight:600;margin-bottom:14px}
+.cap>p{color:var(--muted);margin-bottom:24px}
 .cap a{color:var(--navy-2)}
-.cap .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
-.tag{font-size:14px;padding:5px 12px;border-radius:999px;background:var(--white);border:1px solid var(--line);color:var(--ink)}
+.did{border-top:1px solid var(--line);padding-top:20px;margin-bottom:26px}
+.did h4{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:12px}
+
+/* checklists: used in werk, prijzen and voor wie */
+.checks{list-style:none;display:grid;gap:10px}
+.checks li{position:relative;padding-left:32px;font-size:16px;line-height:1.45}
+.checks li::before{content:'';position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:var(--ice) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.6 6.2l2.2 2.2 4.6-4.9' fill='none' stroke='%230e2140' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/11px no-repeat}
+.checks li b{display:block;font-weight:600}
+.checks li span{display:block;font-size:14.5px;color:var(--muted)}
+.checks.two{grid-template-columns:1fr 1fr;gap:16px 28px}
+.dark .checks li::before,.pick .checks li::before{background-color:rgba(120,162,220,.2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.6 6.2l2.2 2.2 4.6-4.9' fill='none' stroke='%2378a2dc' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.dark .checks li span,.pick .checks li span{color:var(--fog)}
 
 /* ===== prijzen ===== */
 .prices{padding:130px 0;background:var(--paper-2);border-top:1px solid var(--line)}
 .price-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:stretch}
 .site{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.grow{position:relative;height:250px;background:linear-gradient(180deg,var(--paper) 0%,var(--ice) 100%);border-bottom:1px solid var(--line);display:flex;align-items:end;justify-content:center;gap:34px;padding:0 24px 34px;overflow:hidden}
-.grow .set{display:flex;gap:6px;align-items:end}
+.grow{position:relative;height:250px;background:linear-gradient(180deg,var(--paper) 0%,var(--ice) 100%);border-bottom:1px solid var(--line);display:flex;align-items:end;justify-content:center;gap:34px;padding:0 24px 24px;overflow:hidden}
 .sheetp{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:7px;display:grid;gap:5px;align-content:start;box-shadow:0 10px 20px -14px rgba(0,0,0,.3);transition:transform .7s var(--ease)}
 .sheetp i{display:block;height:4px;border-radius:2px;background:var(--sand)}
 .sheetp i.h{height:7px;background:var(--ink);width:70%}
@@ -169,7 +188,7 @@ header.scrolled{background:rgba(242,244,247,.92);backdrop-filter:blur(12px);bord
 .sheetp i.p{height:18px;background:var(--ice)}
 .s1 .sheetp{width:70px;height:120px}
 .s2 .sheetp{width:52px;height:88px}
-.s3{display:grid!important;grid-template-columns:repeat(4,38px);gap:6px}
+.s3 .sh{display:grid;grid-template-columns:repeat(4,38px);gap:6px}
 .s3 .sheetp{height:52px;padding:5px;gap:4px}
 .grow .set{opacity:.35;transition:opacity .6s ease}
 .grow .set.on{opacity:1}
@@ -179,22 +198,33 @@ header.scrolled{background:rgba(242,244,247,.92);backdrop-filter:blur(12px);bord
 .site h3{font-size:36px}
 .amount{font-family:var(--display);font-size:20px;color:var(--muted)}
 .amount b{font-weight:500;font-size:40px;color:var(--navy);letter-spacing:-.03em}
-.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.chips li{font-size:15px;padding:5px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
-.chips li.hl{background:var(--navy);border-color:var(--navy);color:var(--paper)}
-.note{font-size:15px;color:var(--muted);margin-top:auto}
-.plans{display:grid;gap:16px;align-content:start}
-.plan{border-radius:18px;padding:28px 30px;background:var(--white);border:1px solid var(--line);display:grid;grid-template-columns:auto 1fr auto;gap:4px 18px;align-items:center;transition:transform .5s var(--ease),box-shadow .5s}
+.site .lead{color:var(--muted);font-size:16px;margin-top:-6px}
+.amount.soft b{font-size:24px;color:var(--blue-dk)}
+.note{font-size:15px;color:var(--muted);margin-top:auto;padding-top:16px;border-top:1px dashed var(--line)}
+.grow .set{display:flex;flex-direction:column;align-items:center;gap:12px}
+.grow .sh{display:flex;gap:6px;align-items:end}
+.lbl{font-size:13px;font-weight:600;color:var(--muted);transition:color .5s}
+.grow .set.on .lbl{color:var(--navy)}
+.tile{width:112px;height:112px;border-radius:16px;background:var(--white);border:1px solid var(--line);display:grid;place-items:center;box-shadow:0 14px 26px -18px rgba(0,0,0,.35);transition:transform .7s var(--ease)}
+.tile svg{width:76px;height:76px}
+.grow .set.on .tile{transform:translateY(calc(-6px * var(--m)))}
+.plans-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin:56px 0 18px}
+.plans-head h3{font-size:30px}
+.plans-head p{font-size:15px;color:var(--muted)}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.plan{border-radius:18px;padding:28px 30px;background:var(--white);border:1px solid var(--line);transition:transform .5s var(--ease),box-shadow .5s}
 .plan:hover{transform:translateY(calc(-4px * var(--m)));box-shadow:0 24px 50px -28px rgba(14,33,64,.4)}
 .plan.pick{background:var(--navy);border-color:var(--navy);color:var(--paper)}
-.plan svg{grid-row:span 2;width:40px;height:40px}
-.plan h3{font-size:24px}
-.plan p{font-size:15px;color:var(--muted);grid-column:2}
-.plan.pick p{color:var(--fog)}
-.plan .pm{grid-row:1/3;grid-column:3;text-align:right;font-family:var(--display);font-size:30px;letter-spacing:-.02em;line-height:1}
+.plan-head{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.plan-head svg{width:40px;height:40px;flex:none}
+.plan-head h3{font-size:24px;flex:1}
+.plan-head h3 small{display:block;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:0;color:var(--blue);margin-top:4px}
+.plan .pm{text-align:right;font-family:var(--display);font-size:30px;letter-spacing:-.02em;line-height:1}
 .plan .pm small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);letter-spacing:0;margin-top:4px}
 .plan.pick .pm small{color:var(--fog)}
-.plans .btw{font-size:14px;color:var(--muted);padding:0 6px}
+.plan .checks{grid-template-columns:1fr 1fr;gap:10px 20px}
+.plan .checks li{font-size:15px}
+.btw{font-size:14px;color:var(--muted);margin-top:16px}
 
 /* ===== info tabs ===== */
 .info{padding:120px 0}
@@ -206,17 +236,18 @@ header.scrolled{background:rgba(242,244,247,.92);backdrop-filter:blur(12px);bord
 .tabpane[hidden]{display:none}
 @keyframes paneIn{from{opacity:0;transform:translateY(calc(8px * var(--m)))}to{opacity:1;transform:none}}
 .aud{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.aud-c{border-radius:14px;padding:30px;background:var(--paper);display:grid;grid-template-columns:auto 1fr;gap:6px 20px;align-items:start}
+.aud-c{border-radius:16px;padding:32px;background:var(--paper);display:grid;gap:26px;align-content:start}
 .aud-c.dark{background:var(--navy);color:var(--paper)}
-.aud-ic{grid-row:span 3;width:58px;height:58px;border-radius:14px;background:var(--white);display:grid;place-items:center}
-.aud-c.dark .aud-ic{background:rgba(255,255,255,.1)}
-.aud-ic svg{width:30px;height:30px}
-.aud-c h3{font-size:28px}
-.aud-c p{color:var(--muted);font-size:16px}
-.aud-c.dark p{color:var(--fog)}
-.aud-c ul{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
-.aud-c li{font-size:14px;padding:4px 11px;border-radius:999px;background:var(--white);border:1px solid var(--line)}
-.aud-c.dark li{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16)}
+.aud-top{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.aud-mock{width:96px;height:96px;border-radius:14px;background:var(--white);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:5px}
+.aud-c.dark .aud-mock{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12)}
+.aud-mock .sheetp{width:24px;height:44px;padding:4px;gap:3px;box-shadow:none}
+.aud-mock .sheetp.tall{width:42px;height:70px;padding:6px;gap:4px}
+.aud-mock .sheetp i.p{height:10px}
+.aud-c h3{font-size:30px;margin-bottom:6px}
+.aud-c .aud-top p{color:var(--muted);font-size:16px}
+.aud-c.dark .aud-top p{color:var(--fog)}
+.aud-c .checks li{font-size:16px}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
 .steps::before{content:'';position:absolute;left:0;right:0;top:11px;height:2px;background:var(--line)}
 .steps .bar{position:absolute;left:0;top:11px;height:2px;width:0;background:var(--blue);transition:width 1.6s cubic-bezier(.3,.7,.2,1) .2s}
@@ -258,6 +289,7 @@ footer a{color:#d5deec;text-decoration:none}
   .hero{padding:120px 0 90px}
   .hero-grid,.case,.case.flip,.contact-grid,.price-grid{grid-template-columns:1fr;gap:48px}
   .price-grid{gap:24px}
+  .plans{grid-template-columns:1fr}
   .case.flip .show{order:0}
   .aud,.qa{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr;row-gap:32px}
@@ -274,8 +306,9 @@ footer a{color:#d5deec;text-decoration:none}
   .burger{display:block}
   header.open{background:var(--paper);color:var(--ink)}
   .tabpane{padding:28px 20px 32px}
-  .aud-c{padding:22px;grid-template-columns:1fr}
-  .aud-ic{grid-row:auto}
+  .aud-c{padding:22px}
+  .aud-top{grid-template-columns:1fr}
+  .aud-mock{width:80px;height:80px}
   .steps{grid-template-columns:1fr}
   .row2{grid-template-columns:1fr}
   .phone-s{width:26%;border-width:4px;border-radius:14px}
@@ -285,14 +318,14 @@ footer a{color:#d5deec;text-decoration:none}
   .s1 .sheetp{width:48px;height:84px}
   .s2 .sheetp{width:34px;height:60px}
   .s2 .sheetp:nth-child(3){display:none}
-  .s3{grid-template-columns:repeat(3,26px)}
+  .s3 .sh{grid-template-columns:repeat(3,26px)}
   .s3 .sheetp{height:38px;padding:4px}
   .s3 .sheetp:nth-child(n+7){display:none}
+  .f-mail{left:6px;top:40%}.f-seo{left:6px}
+  .tile{width:84px;height:84px}.tile svg{width:58px;height:58px}
   .site-body,.plan{padding:24px 22px}
-  .plan{grid-template-columns:1fr auto}
-  .plan svg{display:none}
-  .plan p{grid-column:1}
-  .plan .pm{grid-column:2}
+  .checks.two,.plan .checks{grid-template-columns:1fr}
+  .plan-head svg{display:none}
 }
 </style>
 </head>
@@ -320,7 +353,7 @@ footer a{color:#d5deec;text-decoration:none}
   <div class="wrap hero-grid">
     <div>
       <h1 class="rv">Websites voor <span>zzp en mkb.</span></h1>
-      <p class="sub rv">Vanaf €199. In twee weken online.</p>
+      <p class="sub rv">Ontwerp, bouw en hosting door één vast aanspreekpunt. Vanaf €199, binnen twee weken online.</p>
       <div class="hero-actions rv">
         <a href="#contact" class="btn">Vraag een offerte aan <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
         <a href="#werk" class="textlink">Bekijk werk</a>
@@ -378,6 +411,14 @@ footer a{color:#d5deec;text-decoration:none}
           <div class="b m-card" style="--i:5"><span class="img" style="background:#c9d8ee"></span><span class="ln"></span></div>
         </div>
       </div>
+      <div class="float f-mail" aria-hidden="true">
+        <span class="ic"><svg viewBox="0 0 18 18" fill="none" stroke="#0e2140" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M2.5 5l6.5 5 6.5-5"/></svg></span>
+        <div><b>Nieuwe aanvraag</b><span id="f-mail-from">via jouwnaam.nl</span></div>
+      </div>
+      <div class="float f-seo" aria-hidden="true">
+        <span class="ic"><svg viewBox="0 0 18 18" fill="none" stroke="#0e2140" stroke-width="1.6" stroke-linecap="round"><circle cx="8" cy="8" r="5"/><path d="M12 12l4 4"/></svg></span>
+        <div><b>Vindbaar</b><span>in Google en ChatGPT</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -399,8 +440,19 @@ footer a{color:#d5deec;text-decoration:none}
         </a>
         <div class="cap rv">
           <h3>Mentink op Maat</h3>
-          <p>Boekhouder in Amsterdam en Hoofddorp.</p>
-          <div class="tags"><span class="tag">Onepager</span><span class="tag">Tarieven</span><span class="tag">Contactformulier</span></div>
+          <p class="meta">Boekhouder voor zzp en mkb, Amsterdam en Hoofddorp</p>
+          <p>Job wilde een site die in één keer laat zien wat hij doet en wat het kost.</p>
+          <div class="did">
+            <h4>Wat Axon deed</h4>
+            <ul class="checks">
+              <li>Ontwerp en bouw van de complete onepager</li>
+              <li>Pakketten met maandprijs en uurtarief in één overzicht</li>
+              <li>Contactformulier dat direct in zijn mailbox komt</li>
+              <li>Aangemeld bij Google en Bing, met sitemap</li>
+              <li>Open voor AI-zoekers zoals ChatGPT</li>
+              <li>Hosting, domein en SSL geregeld</li>
+            </ul>
+          </div>
           <a class="textlink" href="https://mentinkopmaat.nl" target="_blank" rel="noopener">mentinkopmaat.nl</a>
         </div>
       </div>
@@ -414,8 +466,19 @@ footer a{color:#d5deec;text-decoration:none}
         </a>
         <div class="cap rv">
           <h3>Le Grand Service</h3>
-          <p>Taxi van en naar Schiphol. Ontwerp op maat, helemaal zoals de klant het wilde.</p>
-          <div class="tags"><span class="tag">Prijscalculator</span><span class="tag">NL en EN</span><span class="tag">WhatsApp</span></div>
+          <p class="meta">Taxi van en naar Schiphol</p>
+          <p>Een ontwerp op maat, helemaal zoals de klant het wilde: rustig, warm en met vaste prijzen in plaats van een meter.</p>
+          <div class="did">
+            <h4>Wat Axon deed</h4>
+            <ul class="checks">
+              <li>Ontwerp en bouw in de stijl van de klant</li>
+              <li>Prijscalculator die rekent met de echte route</li>
+              <li>Vaste ritprijzen voor de populairste steden</li>
+              <li>De hele site in het Nederlands en Engels</li>
+              <li>Reserveren via WhatsApp of telefoon in één tik</li>
+              <li>Eigen domein, SSL en hosting geregeld</li>
+            </ul>
+          </div>
           <a class="textlink" href="https://legrandservice.nl" target="_blank" rel="noopener">legrandservice.nl</a>
         </div>
       </div>
@@ -431,45 +494,85 @@ footer a{color:#d5deec;text-decoration:none}
     </div>
     <div class="price-grid">
       <article class="site rv">
-        <div class="grow" id="grow" aria-hidden="true">
-          <div class="set s1 on"><div class="sheetp"><i class="h"></i><i></i><i class="p"></i><i></i><i class="c"></i><i></i><i class="p"></i><i class="c"></i></div></div>
-          <div class="set s2">
+        <div class="grow" aria-hidden="true">
+          <div class="set s1 on"><div class="sh"><div class="sheetp"><i class="h"></i><i></i><i class="p"></i><i></i><i class="c"></i><i></i><i class="p"></i><i class="c"></i></div></div><span class="lbl">1 pagina</span></div>
+          <div class="set s2"><div class="sh">
             <div class="sheetp"><i class="h"></i><i></i><i class="p"></i><i class="c"></i></div>
             <div class="sheetp"><i class="h"></i><i></i><i></i><i class="p"></i></div>
             <div class="sheetp"><i class="h"></i><i></i><i></i><i class="c"></i></div>
-          </div>
-          <div class="set s3">
+          </div><span class="lbl">Een paar pagina's</span></div>
+          <div class="set s3"><div class="sh">
             <div class="sheetp"><i class="h"></i><i></i><i></i></div><div class="sheetp"><i class="h"></i><i></i><i></i></div><div class="sheetp"><i class="h"></i><i class="p"></i></div><div class="sheetp"><i class="h"></i><i></i><i></i></div>
             <div class="sheetp"><i class="h"></i><i></i><i></i></div><div class="sheetp"><i class="h"></i><i class="c"></i></div><div class="sheetp"><i class="h"></i><i></i><i></i></div><div class="sheetp"><i class="h"></i><i></i><i></i></div>
-          </div>
+          </div><span class="lbl">Grote site</span></div>
         </div>
         <div class="site-body">
           <div class="site-top">
             <h3>Website</h3>
             <span class="amount">vanaf <b>€199</b></span>
           </div>
-          <ul class="chips">
-            <li>Eigen ontwerp</li><li>Werkt op mobiel</li><li>Contactformulier</li><li class="hl">SEO en GEO</li><li>Op jouw naam</li>
+          <ul class="checks two">
+            <li><b>Eigen ontwerp</b><span>Gemaakt voor jouw bedrijf, geen template.</span></li>
+            <li><b>Werkt op elk scherm</b><span>Telefoon, tablet en computer.</span></li>
+            <li><b>Contactformulier</b><span>Aanvragen komen direct in je mail.</span></li>
+            <li><b>SEO en GEO</b><span>Vindbaar in Google en AI-zoekers.</span></li>
+            <li><b>Snel en veilig</b><span>Korte laadtijd, SSL inbegrepen.</span></li>
+            <li><b>Van jou</b><span>Site en domein op jouw naam.</span></li>
           </ul>
-          <p class="note">Meer pagina's of extra's maken het iets meer. Je weet vooraf altijd de prijs.</p>
+          <p class="note">€199 is een site van één pagina. Meer pagina's maken het iets meer. Je weet vooraf altijd de prijs.</p>
         </div>
       </article>
 
-      <div class="plans">
-        <article class="plan rv">
+      <article class="site rv">
+        <div class="grow" aria-hidden="true">
+          <div class="set on"><div class="tile"><svg viewBox="0 0 96 96"><rect x="6" y="12" width="56" height="22" rx="9" fill="#dce6f4"/><rect x="14" y="20.5" width="36" height="5" rx="2.5" fill="#b8c7de"/><rect x="34" y="42" width="56" height="22" rx="9" fill="#0e2140"/><rect x="42" y="50.5" width="38" height="5" rx="2.5" fill="#78a2dc"/><rect x="6" y="72" width="32" height="15" rx="7.5" fill="#dce6f4"/><circle cx="15" cy="79.5" r="2" fill="#5a6475"/><circle cx="22" cy="79.5" r="2" fill="#5a6475"/><circle cx="29" cy="79.5" r="2" fill="#5a6475"/></svg></div><span class="lbl">AI-chatbot</span></div>
+          <div class="set"><div class="tile"><svg viewBox="0 0 96 96"><path d="M30 24h20a8 8 0 0 1 8 8v8M58 58v8a8 8 0 0 1-8 8H30" fill="none" stroke="#b8c7de" stroke-width="3" stroke-linecap="round"/><rect x="8" y="14" width="24" height="20" rx="6" fill="#0e2140"/><rect x="42" y="38" width="34" height="22" rx="7" fill="#78a2dc"/><path d="M52 49l4 4 8-8" fill="none" stroke="#0e2140" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="64" width="24" height="20" rx="6" fill="#dce6f4"/></svg></div><span class="lbl">Automatisering</span></div>
+          <div class="set"><div class="tile"><svg viewBox="0 0 96 96"><rect x="16" y="6" width="64" height="84" rx="11" fill="#0e2140"/><rect x="24" y="14" width="48" height="20" rx="5" fill="#dce6f4"/><rect x="46" y="21.5" width="20" height="5" rx="2.5" fill="#0e2140"/><g fill="#1b3a68"><rect x="24" y="42" width="13" height="10" rx="3"/><rect x="41.5" y="42" width="13" height="10" rx="3"/><rect x="59" y="42" width="13" height="10" rx="3"/><rect x="24" y="57" width="13" height="10" rx="3"/><rect x="41.5" y="57" width="13" height="10" rx="3"/><rect x="59" y="57" width="13" height="10" rx="3"/><rect x="24" y="72" width="13" height="10" rx="3"/><rect x="41.5" y="72" width="13" height="10" rx="3"/></g><rect x="59" y="72" width="13" height="10" rx="3" fill="#78a2dc"/></svg></div><span class="lbl">Calculator</span></div>
+        </div>
+        <div class="site-body">
+          <div class="site-top">
+            <h3>Extra mogelijkheden</h3>
+            <span class="amount soft"><b>in overleg</b></span>
+          </div>
+          <p class="lead">Meer nodig dan een website? Dit bouwen we er ook bij.</p>
+          <ul class="checks two">
+            <li><b>AI-chatbot</b><span>Beantwoordt vragen van bezoekers, dag en nacht.</span></li>
+            <li><b>Automatiseringen</b><span>Mails, offertes en opvolging die vanzelf gaan.</span></li>
+            <li><b>Prijscalculator</b><span>Klanten zien meteen wat het kost.</span></li>
+            <li><b>Online afspraken</b><span>Laat klanten zelf een tijd kiezen.</span></li>
+            <li><b>Koppelingen</b><span>WhatsApp, agenda of je boekhouding.</span></li>
+            <li><b>Blog of tweede taal</b><span>Nieuws, kennisbank of een Engelse versie.</span></li>
+          </ul>
+          <p class="note">We bespreken het samen bij de offerte. Je krijgt vooraf een vaste prijs.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="plans-head rv">
+      <h3>Hosting per maand</h3>
+      <p>Maandelijks opzegbaar. Alle prijzen excl. btw.</p>
+    </div>
+    <div class="plans">
+      <article class="plan rv">
+        <div class="plan-head">
           <svg viewBox="0 0 40 40" fill="none" stroke="#1b3a68" stroke-width="2" aria-hidden="true"><rect x="6" y="8" width="28" height="10" rx="3"/><rect x="6" y="22" width="28" height="10" rx="3"/><circle cx="12" cy="13" r="1.4" fill="#78a2dc" stroke="none"/><circle cx="12" cy="27" r="1.4" fill="#78a2dc" stroke="none"/></svg>
           <h3>Hosting</h3>
-          <p>Domein, SSL en back-ups.</p>
           <div class="pm">€14,99<small>per maand</small></div>
-        </article>
-        <article class="plan pick rv">
+        </div>
+        <ul class="checks">
+          <li>.nl-domein</li><li>SSL-certificaat</li><li>Dagelijkse back-ups</li><li>Monitoring</li>
+        </ul>
+      </article>
+      <article class="plan pick rv">
+        <div class="plan-head">
           <svg viewBox="0 0 40 40" fill="none" stroke="#78a2dc" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="8" width="28" height="10" rx="3"/><rect x="6" y="22" width="16" height="10" rx="3"/><path d="M27 27l3 3 6-7"/></svg>
-          <h3>Hosting en service</h3>
-          <p>Plus updates, kleine aanpassingen en SEO bijhouden.</p>
+          <h3>Hosting en service<small>Aanrader</small></h3>
           <div class="pm">€19,99<small>per maand</small></div>
-        </article>
-        <p class="btw rv">Maandelijks opzegbaar. Prijzen excl. btw.</p>
-      </div>
+        </div>
+        <ul class="checks">
+          <li>Alles van Hosting</li><li>Updates en beveiliging</li><li>Elke maand kleine aanpassingen</li><li>SEO en GEO bijhouden</li>
+        </ul>
+      </article>
     </div>
   </div>
 </section>
@@ -487,16 +590,28 @@ footer a{color:#d5deec;text-decoration:none}
       <div class="tabpane" role="tabpanel" id="p-wie" aria-labelledby="t-wie">
         <div class="aud">
           <div class="aud-c">
-            <span class="aud-ic"><svg viewBox="0 0 30 30" fill="none" stroke="#1b3a68" stroke-width="2" stroke-linecap="round"><circle cx="15" cy="10" r="5"/><path d="M5 26c1.5-5.5 5.5-8 10-8s8.5 2.5 10 8"/></svg></span>
-            <h3>Zzp'er</h3>
-            <p>Snel online met één sterke pagina.</p>
-            <ul><li>Live in twee weken</li><li>Bedrijfsprofiel op Google</li><li>KvK en btw erop</li></ul>
+            <div class="aud-top">
+              <div class="aud-mock" aria-hidden="true"><div class="sheetp tall"><i class="h"></i><i></i><i class="p"></i><i></i><i class="c"></i></div></div>
+              <div><h3>Zzp'er</h3><p>Je wilt snel en zonder gedoe online, met een site die laat zien wat je doet en wat het kost.</p></div>
+            </div>
+            <ul class="checks">
+              <li><b>Eén sterke pagina</b><span>Wie je bent, je diensten, je tarieven en contact.</span></li>
+              <li><b>Binnen twee weken live</b><span>Jij levert de basis aan, wij doen de rest.</span></li>
+              <li><b>Gevonden in je regio</b><span>Google Bedrijfsprofiel goed ingesteld.</span></li>
+              <li><b>Netjes geregeld</b><span>KvK- en btw-gegevens correct op je site.</span></li>
+            </ul>
           </div>
           <div class="aud-c dark">
-            <span class="aud-ic"><svg viewBox="0 0 30 30" fill="none" stroke="#78a2dc" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="11" r="4"/><circle cx="21" cy="11" r="4"/><path d="M3 25c1-4 4-6.5 7-6.5s6 2.5 7 6.5M14 25c1-4 4-6.5 7-6.5s6 2.5 7 6.5"/></svg></span>
-            <h3>Mkb</h3>
-            <p>Een site die meegroeit met je bedrijf.</p>
-            <ul><li>Pagina per dienst</li><li>Blog die je zelf vult</li><li>Maandelijks onderhoud</li></ul>
+            <div class="aud-top">
+              <div class="aud-mock" aria-hidden="true"><div class="sheetp"><i class="h"></i><i></i><i class="p"></i></div><div class="sheetp"><i class="h"></i><i></i><i class="c"></i></div><div class="sheetp"><i class="h"></i><i class="p"></i></div></div>
+              <div><h3>Mkb</h3><p>Je hebt meerdere diensten, een team of vestigingen, en een site die mee moet groeien.</p></div>
+            </div>
+            <ul class="checks">
+              <li><b>Pagina per dienst of vestiging</b><span>Duidelijk voor klanten, beter voor Google.</span></li>
+              <li><b>Blog of nieuws</b><span>Zelf te vullen, zonder technische kennis.</span></li>
+              <li><b>Slimme extra's</b><span>Chatbot, automatiseringen of online afspraken.</span></li>
+              <li><b>Vast aanspreekpunt</b><span>Kleine aanpassingen zitten in hosting en service.</span></li>
+            </ul>
           </div>
         </div>
       </div>
@@ -504,10 +619,10 @@ footer a{color:#d5deec;text-decoration:none}
       <div class="tabpane" role="tabpanel" id="p-proces" aria-labelledby="t-proces" hidden>
         <div class="steps" id="steps">
           <span class="bar"></span>
-          <div class="step"><span class="when">Dag 1</span><h3>Kennismaken</h3><p>Kort gesprek en een vaste prijs.</p></div>
-          <div class="step"><span class="when">Week 1</span><h3>Ontwerp</h3><p>Eerste versie, jij geeft feedback.</p></div>
-          <div class="step"><span class="when">Week 2</span><h3>Bouwen</h3><p>Testen op telefoon, klaar voor Google.</p></div>
-          <div class="step"><span class="when">Daarna</span><h3>Live</h3><p>Op je eigen domein. Wijziging? Stuur een mail.</p></div>
+          <div class="step"><span class="when">Dag 1</span><h3>Kennismaken</h3><p>We bespreken wat je doet en wat je nodig hebt. Daarna krijg je een vaste prijs.</p></div>
+          <div class="step"><span class="when">Week 1</span><h3>Ontwerp</h3><p>Je ziet een eerste versie in je browser en geeft feedback.</p></div>
+          <div class="step"><span class="when">Week 2</span><h3>Bouwen</h3><p>De site wordt afgemaakt, getest op elk scherm en klaargezet voor Google en AI-zoekers.</p></div>
+          <div class="step"><span class="when">Daarna</span><h3>Live</h3><p>Online op je eigen domein. Iets wijzigen? Stuur een mail.</p></div>
         </div>
       </div>
 
@@ -516,12 +631,13 @@ footer a{color:#d5deec;text-decoration:none}
           <div>
             <details><summary>Is de site van mij?</summary><p>Ja. Site en domein staan op jouw naam, ook als je stopt met hosting.</p></details>
             <details><summary>Wat zijn SEO en GEO?</summary><p>SEO zorgt dat Google je vindt. GEO zorgt dat AI-zoekers als ChatGPT je noemen.</p></details>
-            <details><summary>Ik heb geen teksten of foto's.</summary><p>Geen probleem. Na een kort gesprek schrijf ik ze voor je.</p></details>
+            <details><summary>Ik heb geen teksten of foto's.</summary><p>Geen probleem. Na een kort gesprek schrijf ik de teksten, en we kijken samen naar passende foto's.</p></details>
+            <details><summary>Kan ik later iets laten aanpassen?</summary><p>Ja. Met hosting en service zitten kleine wijzigingen elke maand erbij.</p></details>
           </div>
           <div>
-            <details><summary>Moet ik hosting bij Axon nemen?</summary><p>Nee. Wel makkelijk: dan regel ik updates, back-ups en je domein.</p></details>
-            <details><summary>Kan ik later iets laten aanpassen?</summary><p>Ja. Met hosting en service zitten kleine wijzigingen erbij.</p></details>
-            <details><summary>Hoe betaal ik?</summary><p>De helft bij de start, de helft als de site live staat.</p></details>
+            <details><summary>Wat kost een grotere site?</summary><p>Dat hangt af van het aantal pagina's en extra's. Na het eerste gesprek krijg je een vaste prijs, zonder verrassingen achteraf.</p></details>
+            <details><summary>Moet ik hosting bij Axon nemen?</summary><p>Nee. Wel makkelijk: dan regel ik updates, back-ups en je domein, en heb je één aanspreekpunt.</p></details>
+            <details><summary>Hoe betaal ik?</summary><p>De helft bij de start, de helft als de site live staat. Hosting gaat per maand.</p></details>
           </div>
         </div>
       </div>
@@ -587,21 +703,28 @@ document.querySelectorAll('.rv').forEach(el=>{const sib=[...el.parentElement.chi
 const build=document.getElementById('build'),url=document.getElementById('url');
 const urls={zzp:'jouwnaam.nl',mkb:'jouwbedrijf.nl'};
 let mode='zzp',auto=true;
+const floats=[...build.querySelectorAll('.float')],mailFrom=document.getElementById('f-mail-from');
+let ft;
+function showPage(m){
+  build.querySelectorAll('.pg[data-pg="'+m+'"]').forEach(p=>p.classList.add('on'));
+  clearTimeout(ft);ft=setTimeout(()=>floats.forEach(f=>f.classList.add('pop')),1300);
+}
 function setMode(m){
   if(m===mode)return;mode=m;
   build.querySelectorAll('.modes button').forEach(b=>{const on=b.dataset.mode===m;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
   build.querySelectorAll('.pg').forEach(p=>p.classList.remove('on'));
-  url.textContent=urls[m];
-  setTimeout(()=>build.querySelectorAll('.pg[data-pg="'+m+'"]').forEach(p=>p.classList.add('on')),350);
+  floats.forEach(f=>f.classList.remove('pop'));
+  url.textContent=urls[m];mailFrom.textContent='via '+urls[m];
+  setTimeout(()=>showPage(m),350);
 }
 build.querySelectorAll('.modes button').forEach(b=>b.addEventListener('click',()=>{auto=false;setMode(b.dataset.mode);}));
-setInterval(()=>{if(auto&&!document.hidden)setMode(mode==='zzp'?'mkb':'zzp');},5200);
+setInterval(()=>{if(auto&&!document.hidden)setMode(mode==='zzp'?'mkb':'zzp');},6500);
 build.querySelectorAll('.pg.on').forEach(p=>p.classList.remove('on'));
-new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){setTimeout(()=>build.querySelectorAll('.pg[data-pg="zzp"]').forEach(p=>p.classList.add('on')),300);o.disconnect();}}).observe(build);
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){setTimeout(()=>showPage('zzp'),300);o.disconnect();}}).observe(build);
 
 /* prices: the site grows from one page to many, on a slow loop */
-const sets=[...document.querySelectorAll('#grow .set')];let gi=0;
-setInterval(()=>{if(document.hidden)return;sets[gi].classList.remove('on');gi=(gi+1)%sets.length;sets[gi].classList.add('on');},2200);
+document.querySelectorAll('.grow').forEach((g,k)=>{const sets=[...g.querySelectorAll('.set')];let gi=0;
+  setTimeout(()=>setInterval(()=>{if(document.hidden)return;sets[gi].classList.remove('on');gi=(gi+1)%sets.length;sets[gi].classList.add('on');},2400),k*1200);});
 
 /* work: slow auto-scroll on touch screens without hover (not with reduced motion) */
 if(!reduce&&!matchMedia('(hover: hover)').matches){
