@@ -9,18 +9,18 @@
 <meta property="og:title" content="Axon | Websites voor zzp en mkb">
 <meta property="og:description" content="Vaste prijs vanaf €695, hosting vanaf €25 per maand, één vast aanspreekpunt.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="mentink.jpg">
+<meta property="og:image" content="og.jpg">
 <meta name="theme-color" content="#173a26">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600&family=Funnel+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#f5f1e8; --paper-2:#ece6d8; --white:#fffdf8;
   --pine:#173a26; --pine-2:#24543a; --pine-soft:#dfe7dc;
   --clay:#c4552f; --clay-dk:#a5431f;
   --ink:#1d211e; --muted:#5e655f; --line:#d8d0bf;
-  --serif:'Fraunces',Georgia,serif; --sans:'Instrument Sans',system-ui,sans-serif;
+  --serif:'Funnel Display',system-ui,sans-serif; --sans:'Funnel Sans',system-ui,sans-serif;
   --m:1;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -29,7 +29,7 @@ body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:
 img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;line-height:1.1}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.025em;line-height:1.05}
 h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:18px}
 .lede{color:var(--muted);font-size:19px;max-width:560px}
 
@@ -66,40 +66,27 @@ header.scrolled{border-bottom-color:var(--line)}
 .hero h1{font-size:clamp(40px,5.6vw,68px);margin-bottom:24px;color:var(--ink)}
 .hero p{font-size:20px;color:var(--muted);max-width:500px;margin-bottom:34px}
 .hero-actions{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
-.facts{display:flex;gap:28px;margin-top:44px;padding-top:24px;border-top:1px solid var(--line);flex-wrap:wrap}
-.facts div{font-size:15px;color:var(--muted)}
-.facts strong{display:block;font-family:var(--serif);font-size:26px;font-weight:500;color:var(--pine)}
-
-.browser{background:var(--white);border:1px solid var(--line);border-radius:12px;box-shadow:0 30px 60px -30px rgba(23,58,38,.35),0 2px 6px rgba(0,0,0,.04);overflow:hidden;transform:rotate(-.6deg)}
-.browser-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--paper)}
-.browser-bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
-.browser-bar span{margin-left:12px;font-size:13px;color:var(--muted);background:var(--white);border:1px solid var(--line);border-radius:5px;padding:3px 12px}
-.browser-view{aspect-ratio:1280/990;overflow:hidden}
-.browser-view img{width:100%;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
-.browser:hover .browser-view img{transform:scale(1.025)}
-.hero-note{font-size:14px;color:var(--muted);margin-top:16px;text-align:right}
-.hero-note a{color:var(--pine)}
-
-/* voor wie */
-.who{padding:96px 0;background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.who-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:48px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.who-col{padding:40px}
-.who-col+.who-col{border-left:1px solid var(--line);background:var(--pine);color:#eef2ec}
-.who-col h3{font-size:30px;margin-bottom:12px}
-.who-col p{color:var(--muted);margin-bottom:22px}
-.who-col+.who-col p{color:#b9c8bc}
-.who-col ul{list-style:none;display:grid;gap:10px}
-.who-col li{padding-left:26px;position:relative;font-size:17px}
-.who-col li::before{content:'';position:absolute;left:0;top:.62em;width:12px;height:2px;background:var(--clay)}
-.who-col+.who-col li::before{background:#9fc5a8}
+.audience{background:var(--white);border:1px solid var(--line);border-radius:12px;box-shadow:0 30px 60px -34px rgba(23,58,38,.32);overflow:hidden}
+.aud{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:30px 32px}
+.aud+.aud{border-top:1px solid var(--line)}
+.aud h3{font-size:26px;grid-column:1/-1}
+.aud p{font-size:16px;color:var(--muted);max-width:340px}
+.aud .from{text-align:right;align-self:end;white-space:nowrap;font-size:14px;color:var(--muted);line-height:1.3}
+.aud .from b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;color:var(--pine);letter-spacing:-.02em}
+.aud-foot{padding:16px 32px;background:var(--pine-soft);font-size:15px;color:var(--pine)}
 
 /* werk */
 .work{padding:104px 0}
-.case{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center;margin-top:48px}
-.case-img{position:relative;display:grid;place-items:center;aspect-ratio:5/4;border-radius:10px;overflow:hidden;background:radial-gradient(120% 90% at 30% 20%,#2a5c40 0%,var(--pine) 55%,#0f2a1b 100%);text-decoration:none;box-shadow:0 24px 50px -28px rgba(0,0,0,.45)}
-.case-img img{width:42%;max-width:190px;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.case-img:hover img{transform:scale(1.05) rotate(-1deg)}
-.case-img span{position:absolute;left:20px;bottom:16px;font-size:14px;color:#b9c8bc}
+.cases{display:grid;gap:96px;margin-top:56px}
+.case{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center}
+.case.flip{grid-template-columns:1fr 1.5fr}
+.case.flip .browser{order:2}
+.browser{display:block;text-decoration:none;background:var(--white);border:1px solid var(--line);border-radius:12px;box-shadow:0 30px 60px -30px rgba(23,58,38,.35),0 2px 6px rgba(0,0,0,.04);overflow:hidden;transition:opacity .8s ease,box-shadow .4s,transform .5s cubic-bezier(.2,.7,.2,1)}
+.browser.in:hover{transform:translateY(calc(-4px * var(--m)));box-shadow:0 40px 70px -30px rgba(23,58,38,.42),0 2px 6px rgba(0,0,0,.04)}
+.browser-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--paper)}
+.browser-bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.browser-bar span{margin-left:12px;font-size:13px;color:var(--muted);background:var(--white);border:1px solid var(--line);border-radius:5px;padding:3px 12px}
+.browser img{width:100%;height:auto;aspect-ratio:1440/900;object-fit:cover;object-position:top}
 .case h3{font-size:34px;margin-bottom:6px}
 .case .meta{font-size:15px;color:var(--muted);margin-bottom:20px}
 .case p{margin-bottom:16px}
@@ -182,8 +169,9 @@ footer{background:#10291b;color:#9fb3a5;font-size:15px;padding:36px 0}
 footer a{color:#d7e2d9;text-decoration:none}
 
 @media (max-width:960px){
-  .hero-grid,.case,.price-layout,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:44px}
-  .browser{transform:none}
+  .hero-grid,.case,.case.flip,.price-layout,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:44px}
+  .case.flip .browser{order:0}
+  .cases{gap:72px}
   .timeline{grid-template-columns:1fr 1fr;row-gap:40px}
   .timeline::before,.timeline .bar{display:none}
 }
@@ -195,9 +183,8 @@ footer a{color:#d7e2d9;text-decoration:none}
   .nav-links a.cta{margin-top:12px;text-align:center;border:0}
   .burger{display:block}
   .hero{padding:40px 0 72px}
-  .who-grid{grid-template-columns:1fr}
-  .who-col+.who-col{border-left:0;border-top:1px solid var(--line)}
-  .who-col,.sheet,.host{padding-left:22px;padding-right:22px}
+  .aud{padding:24px 22px}.aud-foot{padding:14px 22px}
+  .sheet,.host{padding-left:22px;padding-right:22px}
   .tier-head{flex-wrap:wrap}.tier-head .dots{display:none}.tier-head .amt{width:100%;font-size:30px}
   .timeline{grid-template-columns:1fr}
   .row2{grid-template-columns:1fr}
@@ -227,53 +214,25 @@ footer a{color:#d7e2d9;text-decoration:none}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1 class="rv">Een goede website voor je bedrijf, gebouwd en gehost door één vaste maker.</h1>
-      <p class="rv">Axon maakt websites voor zzp'ers en kleine bedrijven. Je betaalt een vaste prijs voor de bouw en daarna een klein bedrag per maand voor hosting. Geen jaarcontract, en de site blijft van jou.</p>
+      <h1 class="rv">Een website laten maken voor een vaste prijs.</h1>
+      <p class="rv">Axon bouwt websites voor zzp'ers en het mkb. De bouw betaal je één keer, de hosting per maand. Na twee weken staat je site meestal online, op jouw naam.</p>
       <div class="hero-actions rv">
         <a href="#contact" class="btn">Vraag een offerte aan <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
         <a href="#prijzen" class="textlink">Bekijk de prijzen</a>
       </div>
-      <div class="facts rv">
-        <div><strong>€695</strong>bouw vanaf</div>
-        <div><strong>€25</strong>hosting per maand</div>
-        <div><strong>2 weken</strong>tot je site live staat</div>
-      </div>
     </div>
-    <div class="rv">
-      <div class="browser">
-        <div class="browser-bar"><i></i><i></i><i></i><span>mentinkopmaat.nl</span></div>
-        <div class="browser-view"><img src="mentink.webp" alt="Homepage van Mentink op Maat, een boekhouder voor zzp'ers en mkb" width="1280" height="990"></div>
-      </div>
-      <p class="hero-note">Gemaakt door Axon: <a href="#werk">Mentink op Maat</a></p>
-    </div>
-  </div>
-</section>
-
-<section class="who" id="voor-wie">
-  <div class="wrap">
-    <h2 class="rv">Voor zzp'ers en voor kleine bedrijven</h2>
-    <p class="lede rv">Een zzp'er wil vooral snel en zonder gedoe online. Een bedrijf met personeel heeft vaak meer pagina's en meer wensen. Beide kan, met dezelfde vaste prijzen.</p>
-    <div class="who-grid rv">
-      <div class="who-col">
+    <div class="audience rv">
+      <div class="aud">
         <h3>Als zzp'er</h3>
-        <p>Je hebt geen tijd om zelf met Wix of WordPress te knutselen. Je wilt een site die klopt, gevonden wordt in je regio en laat zien dat je een echte onderneming bent.</p>
-        <ul>
-          <li>Onepager of een paar pagina's, binnen twee weken live</li>
-          <li>Je Google Bedrijfsprofiel goed ingesteld</li>
-          <li>KvK- en btw-gegevens netjes in de footer</li>
-          <li>Contactformulier dat direct in je mail komt</li>
-        </ul>
+        <p>Eén pagina met wat je doet, je tarieven en een contactformulier. Je Google Bedrijfsprofiel zetten we meteen goed.</p>
+        <div class="from">bouw vanaf<b>€695</b></div>
       </div>
-      <div class="who-col">
+      <div class="aud">
         <h3>Als mkb-bedrijf</h3>
-        <p>Je hebt meerdere diensten, een team of een paar vestigingen. De site moet groeien met je bedrijf en iemand moet hem bijhouden.</p>
-        <ul>
-          <li>Tot tien pagina's of meer, met een eigen pagina per dienst</li>
-          <li>Blog of nieuws dat je zelf kunt vullen</li>
-          <li>Kleine aanpassingen elke maand zonder offerte</li>
-          <li>Snel, veilig en goed vindbaar opgezet</li>
-        </ul>
+        <p>Een pagina per dienst of vestiging, een blog als je die wilt en elke maand ruimte voor kleine aanpassingen.</p>
+        <div class="from">bouw vanaf<b>€1.295</b></div>
       </div>
+      <div class="aud-foot">Hosting vanaf €25 per maand, per maand opzegbaar. Prijzen excl. btw.</div>
     </div>
   </div>
 </section>
@@ -281,18 +240,40 @@ footer a{color:#d7e2d9;text-decoration:none}
 <section class="work" id="werk">
   <div class="wrap">
     <h2 class="rv">Werk</h2>
-    <div class="case">
-      <a class="case-img rv" href="https://mentinkopmaat.nl" target="_blank" rel="noopener" aria-label="Naar mentinkopmaat.nl"><img src="mentink-logo.webp" alt="Logo van Mentink op Maat" loading="lazy" width="320" height="282"><span>mentinkopmaat.nl</span></a>
-      <div class="rv">
-        <h3>Mentink op Maat</h3>
-        <p class="meta">Boekhouding voor zzp'ers en mkb</p>
-        <p>Job Mentink is boekhouder voor zzp'ers en kleine bedrijven. Hij wilde een site die in één keer laat zien wat hij doet en wat het kost. Bezoekers zien de pakketten met maandprijs, het uurtarief en hoe ze contact opnemen.</p>
-        <dl>
-          <dt>Pagina's</dt><dd>Onepager met prijzen, werkwijze en vragen</dd>
-          <dt>Contact</dt><dd>Formulier rechtstreeks naar zijn mailbox</dd>
-          <dt>Gemaakt</dt><dd>Ontwerp en bouw door Axon, 2026</dd>
-        </dl>
-        <a class="textlink" href="https://mentinkopmaat.nl" target="_blank" rel="noopener">Bekijk mentinkopmaat.nl</a>
+    <div class="cases">
+      <div class="case">
+        <a class="browser rv" href="https://mentinkopmaat.nl" target="_blank" rel="noopener" aria-label="Naar mentinkopmaat.nl">
+          <div class="browser-bar"><i></i><i></i><i></i><span>mentinkopmaat.nl</span></div>
+          <img src="werk-mentink.webp" alt="Homepage van Mentink op Maat" loading="lazy" width="1440" height="900">
+        </a>
+        <div class="rv">
+          <h3>Mentink op Maat</h3>
+          <p class="meta">Boekhouder in Amsterdam en Hoofddorp</p>
+          <p>Job Mentink doet de boekhouding voor zzp'ers en kleine bedrijven. Op zijn site zie je direct de pakketten met maandprijs, zijn uurtarief en hoe je hem bereikt.</p>
+          <dl>
+            <dt>Pagina's</dt><dd>Onepager met diensten, tarieven en vragen</dd>
+            <dt>Contact</dt><dd>Formulier rechtstreeks naar zijn mailbox</dd>
+            <dt>Gemaakt</dt><dd>Ontwerp en bouw door Axon, 2026</dd>
+          </dl>
+          <a class="textlink" href="https://mentinkopmaat.nl" target="_blank" rel="noopener">Bekijk mentinkopmaat.nl</a>
+        </div>
+      </div>
+      <div class="case flip">
+        <a class="browser rv" href="https://legrandservice.nl" target="_blank" rel="noopener" aria-label="Naar legrandservice.nl">
+          <div class="browser-bar"><i></i><i></i><i></i><span>legrandservice.nl</span></div>
+          <img src="werk-legrand.webp" alt="Homepage van Le Grand Service met de prijscalculator" loading="lazy" width="1440" height="900">
+        </a>
+        <div class="rv">
+          <h3>Le Grand Service</h3>
+          <p class="meta">Taxi van en naar Schiphol</p>
+          <p>Een taxibedrijf dat met vaste prijzen werkt. Bezoekers vullen een ophaaladres en bestemming in en zien meteen wat de rit kost. Daarna reserveren ze via WhatsApp of bellen ze.</p>
+          <dl>
+            <dt>Pagina's</dt><dd>Homepage met prijscalculator, diensten en vluchtinfo</dd>
+            <dt>Talen</dt><dd>Nederlands en Engels</dd>
+            <dt>Gemaakt</dt><dd>Ontwerp en bouw door Axon, 2026</dd>
+          </dl>
+          <a class="textlink" href="https://legrandservice.nl" target="_blank" rel="noopener">Bekijk legrandservice.nl</a>
+        </div>
       </div>
     </div>
   </div>
@@ -373,8 +354,8 @@ footer a{color:#d7e2d9;text-decoration:none}
     <div class="rv">
       <details><summary>Is de website daarna van mij?</summary><p>Ja. Je betaalt de bouw één keer en de site en het domein staan op jouw naam. Stop je met de hosting, dan krijg je alle bestanden mee.</p></details>
       <details><summary>Moet ik hosting bij Axon afnemen?</summary><p>Nee, maar het is wel het makkelijkst. Dan regel ik updates, back-ups en het domein en hoef jij nergens naar om te kijken. Hosting is per maand opzegbaar.</p></details>
-      <details><summary>Wat als ik nog geen teksten of foto's heb?</summary><p>Dat is heel normaal. Ik kan de teksten schrijven op basis van een gesprek (€95 per pagina) en we kijken samen welke foto's je al hebt of welke stockfoto's passen.</p></details>
-      <details><summary>Word ik gevonden op Google?</summary><p>Elke site wordt technisch goed opgezet voor Google, met een sitemap, nette titels en je Google Bedrijfsprofiel. Hoe hoog je komt hangt ook af van je branche en regio. Dat bespreken we vooraf eerlijk.</p></details>
+      <details><summary>Wat als ik nog geen teksten of foto's heb?</summary><p>Geen probleem. Ik kan de teksten schrijven op basis van een gesprek (€95 per pagina) en we kijken samen welke foto's je al hebt of welke stockfoto's passen.</p></details>
+      <details><summary>Word ik gevonden op Google?</summary><p>Elke site wordt technisch goed opgezet voor Google, met een sitemap, nette titels en je Google Bedrijfsprofiel. Hoe hoog je komt, hangt ook af van je branche en regio. Dat bespreken we vooraf.</p></details>
       <details><summary>Kan ik zelf dingen aanpassen?</summary><p>Kleine wijzigingen zitten in het plan Hosting en onderhoud. Wil je zelf regelmatig berichten plaatsen, dan bouw ik er een blog bij die je zelf kunt vullen.</p></details>
       <details><summary>Hoe betaal ik?</summary><p>De helft bij de start en de helft als de site live staat. Hosting betaal je per maand of per jaar.</p></details>
     </div>
