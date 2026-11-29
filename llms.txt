@@ -4,6 +4,33 @@
 
 ## Pagina's
 
+### Voor zzp
+
+- [Websites voor zzp'ers](https://snefhew.github.io/axon/zzp/): Websites voor zzp'ers per beroep: schilder, fotograaf, trainer, ict-freelancer en meer. Vanaf €199, binnen twee weken online.
+- [Website voor startende zzp'ers](https://snefhew.github.io/axon/zzp/starter/): Net begonnen als zzp'er? Een eerste website vanaf €199, binnen twee weken online, met alles wat je nodig hebt om klanten te vinden.
+- [Website voor schilders](https://snefhew.github.io/axon/zzp/schilder/): Een website voor je schildersbedrijf met projectfoto's, werkgebied, offerteaanvraag en reviews. Vindbaar in je regio, vanaf €199.
+- [Website voor fotografen](https://snefhew.github.io/axon/zzp/fotograaf/): Een portfoliowebsite voor fotografen: groot beeld, snelle laadtijd, pakketten en boekingsaanvragen. Vanaf €199.
+- [Website voor personal trainers](https://snefhew.github.io/axon/zzp/personal-trainer/): Een website voor personal trainers met trajecten, prijzen, resultaten en online een proefles boeken. Vanaf €199.
+- [Website voor ict-freelancers](https://snefhew.github.io/axon/zzp/ict-freelancer/): Een website voor ict-freelancers: je stack, ervaring, beschikbaarheid en eerdere projecten. Gevonden door opdrachtgevers en bemiddelaars.
+- [Website voor hoveniers](https://snefhew.github.io/axon/zzp/hovenier/): Een website voor hoveniers met tuinprojecten, diensten, werkgebied en offerteaanvraag. Vindbaar in je regio, vanaf €199.
+- [Website voor zzp'ers in de zorg](https://snefhew.github.io/axon/zzp/zorgprofessional/): Een website voor zelfstandige zorgprofessionals: specialisaties, werkgebied, registraties en contact. Rustig, duidelijk en betrouwbaar.
+- [Website voor virtueel assistenten](https://snefhew.github.io/axon/zzp/virtueel-assistent/): Een website voor virtueel assistenten en office managers: diensten, uurpakketten, werkwijze en een kennismaking inplannen.
+- [Portfoliowebsite laten maken](https://snefhew.github.io/axon/zzp/portfolio/): Een portfoliowebsite voor creatieve zzp'ers: ontwerpers, fotografen, illustratoren en developers. Je werk groot in beeld, vanaf €199.
+- [Website of alleen LinkedIn?](https://snefhew.github.io/axon/zzp/website-en-linkedin/): Is LinkedIn genoeg als zzp'er, of heb je ook een eigen website nodig? De verschillen op een rij.
+
+### Voor mkb
+
+- [Websites voor het mkb](https://snefhew.github.io/axon/mkb/): Websites voor mkb-bedrijven per branche: bouw, installatie, horeca, makelaardij, advocatuur en meer. Vaste prijs vooraf.
+- [Website voor bouwbedrijven](https://snefhew.github.io/axon/mkb/bouwbedrijf/): Een website voor je bouwbedrijf: projecten, diensten, certificeringen, vacatures en offerteaanvragen. Vaste prijs vooraf.
+- [Website voor installatiebedrijven](https://snefhew.github.io/axon/mkb/installatiebedrijf/): Een website voor installateurs: diensten, storingen melden, onderhoudscontracten en werkgebied. Vindbaar als het spoed heeft.
+- [Website voor horeca](https://snefhew.github.io/axon/mkb/horeca/): Een website voor je restaurant of café: menukaart, reserveren, openingstijden en sfeer. Mooi op telefoon, vanaf €199.
+- [Website voor makelaars](https://snefhew.github.io/axon/mkb/makelaar/): Een website voor makelaarskantoren: aanbod, diensten, waardebepaling aanvragen en het team. Professioneel en goed vindbaar.
+- [Website voor advocatenkantoren](https://snefhew.github.io/axon/mkb/advocatenkantoor/): Een website voor advocatenkantoren en juristen: rechtsgebieden, het team, tarieven en een eerste gesprek aanvragen.
+- [Website voor accountantskantoren](https://snefhew.github.io/axon/mkb/accountantskantoor/): Een website voor accountants- en administratiekantoren: diensten, pakketten, overstappen en een kennisbank. Bekend van Mentink op Maat.
+- [Een vacaturepagina op je website](https://snefhew.github.io/axon/mkb/vacatures/): Vind personeel via je eigen website. Een vacaturepagina die goed vindbaar is in Google en makkelijk solliciteren mogelijk maakt.
+- [Website voor meerdere vestigingen](https://snefhew.github.io/axon/mkb/meerdere-vestigingen/): Een website voor bedrijven met meerdere vestigingen: een pagina per locatie met eigen gegevens, openingstijden en vindbaarheid.
+- [Meer aanvragen uit je website](https://snefhew.github.io/axon/mkb/leads-uit-je-website/): Je hebt een website, maar weinig aanvragen? Zo zorg je dat bezoekers contact opnemen: duidelijke stappen, snelle formulieren en opvolging.
+
 ### Websites
 
 - [Website laten maken als zzp'er](https://snefhew.github.io/axon/website-laten-maken-zzp/): Een eigen website als zzp'er, binnen twee weken online. Eigen ontwerp, vindbaar in Google en AI-zoekers, vanaf €199. Hosting vanaf €14,99 per maand.

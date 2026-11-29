@@ -10,7 +10,8 @@ ROOT = pathlib.Path(__file__).parent
 BASE = "https://snefhew.github.io/axon"   # bij livegang: https://axonwebdesign.nl (bijvoorbeeld)
 LIVE = False                               # False = noindex + robots Disallow
 TODAY = datetime.date.today().isoformat()
-GROUPS = ["Websites", "Hosting", "Vindbaarheid", "Extra's", "Werk", "Branches", "Kennis"]
+GROUPS = ["Voor zzp", "Voor mkb", "Websites", "Hosting", "Vindbaarheid", "Extra's", "Werk", "Branches", "Kennis"]
+SECTIONS = {"zzp": "Voor zzp", "mkb": "Voor mkb"}
 SHOTS = {"werk/mentink-op-maat": ("werk-mentink-lang.webp", "mentinkopmaat.nl", 2400),
          "werk/le-grand-service": ("werk-legrand-lang.webp", "legrandservice.nl", 3416)}
 
@@ -151,7 +152,7 @@ def foot(pre):
 <footer class="foot">
   <div class="wrap foot-in">
     <a href="{pre or './'}" class="logo">{LOGO}Axon</a>
-    <nav><a href="{pre or './'}">Home</a><a href="{pre}#prijzen">Prijzen</a><a href="{pre}meer/">Alle pagina's</a><a href="{pre}#contact">Contact</a></nav>
+    <nav><a href="{pre or './'}">Home</a><a href="{pre}#prijzen">Prijzen</a><a href="{pre}zzp/">Voor zzp</a><a href="{pre}mkb/">Voor mkb</a><a href="{pre}meer/">Alle pagina's</a><a href="{pre}#contact">Contact</a></nav>
     <span>© 2026 Axon</span>
   </div>
 </footer>
@@ -164,6 +165,9 @@ def crumbs(p):
     items = [("Home", "")]
     if p["slug"] != "meer":
         items.append(("Alle pagina's", "meer"))
+        top = p["slug"].split("/")[0]
+        if "/" in p["slug"] and top in SECTIONS:
+            items.append((SECTIONS[top], top))
         items.append((p["h1"], p["slug"]))
     else:
         items.append(("Alle pagina's", "meer"))
@@ -219,6 +223,10 @@ def page_html(p, by_slug):
     if p["faq"]:
         out += '<h2>Vragen</h2>\n<div class="faq">' + "".join(
             f"<details><summary>{html.escape(q)}</summary><p>{inline(a, pre)}</p></details>" for q, a in p["faq"]) + "</div>\n"
+    if p["slug"] in SECTIONS:
+        kids = [x for x in by_slug.values() if x["slug"].startswith(p["slug"] + "/")]
+        out += f'<h2>Alles {SECTIONS[p["slug"]].lower()}</h2><div class="kids">' + "".join(
+            f'<a href="{pre}{k["slug"]}/"><strong>{html.escape(k["h1"])}</strong><span>{html.escape(k["description"])}</span></a>' for k in kids) + "</div>\n"
     out += f"""  </article>
   <aside class="card">
     <p class="card-h">Website vanaf <strong>€199</strong></p>
@@ -265,7 +273,7 @@ def hub_html(pages):
 
 
 def main():
-    pages = parse(ROOT / "content" / "pages.md")
+    pages = parse(ROOT / "content" / "secties.md") + parse(ROOT / "content" / "pages.md")
     by_slug = {p["slug"]: p for p in pages}
     for p in pages:
         assert p["group"] in GROUPS, p["slug"]
@@ -277,7 +285,7 @@ def main():
         (d / "index.html").write_text(page_html(p, by_slug), encoding="utf-8", newline="\n")
     (ROOT / "meer").mkdir(exist_ok=True)
     (ROOT / "meer" / "index.html").write_text(hub_html(pages), encoding="utf-8", newline="\n")
-    for folder in {p["slug"].split("/")[0] for p in pages if "/" in p["slug"]}:
+    for folder in {p["slug"].split("/")[0] for p in pages if "/" in p["slug"]} - set(by_slug):
         (ROOT / folder / "index.html").write_text(
             f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>Axon</title><meta name="robots" content="noindex, follow">'
             f'<meta http-equiv="refresh" content="0; url=../meer/"></head><body><a href="../meer/">Alle pagina\'s</a></body></html>\n',

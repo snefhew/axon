@@ -122,3 +122,10 @@ tr:last-child td{border-bottom:0}
   .rel-grid{grid-template-columns:1fr}
   .prose h2{font-size:28px}
 }
+/* lijst met onderliggende pagina's op /zzp/ en /mkb/ */
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 24px}
+.kids a{display:grid;gap:4px;padding:18px 20px;background:var(--white);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);transition:transform .35s var(--ease),box-shadow .35s}
+.kids a:hover{transform:translateY(-3px);box-shadow:0 20px 40px -26px rgba(14,33,64,.4)}
+.kids strong{font-family:var(--display);font-weight:500;font-size:19px;letter-spacing:-.02em}
+.kids span{font-size:14.5px;color:var(--muted);line-height:1.45}
+@media (max-width:640px){.kids{grid-template-columns:1fr}}
