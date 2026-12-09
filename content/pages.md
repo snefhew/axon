@@ -31,7 +31,7 @@ Vanaf €199 eenmalig voor een site van één pagina. Daarna [hosting](/website-
 === slug: website-laten-maken-mkb
 group: Websites
 title: Website laten maken voor je mkb-bedrijf | Axon
-description: Een website voor je mkb-bedrijf met een pagina per dienst of vestiging, blog en slimme extra's. Vaste prijs vooraf, één vast aanspreekpunt.
+description: Een website voor je mkb-bedrijf met een pagina per dienst of vestiging, blog en slimme extra's. Vaste prijs vooraf, één vast team.
 h1: Website laten maken voor het mkb
 lede: Meerdere diensten, een team of meerdere vestigingen? Dan heb je een site nodig die meegroeit. Met een vaste prijs vooraf.
 related: website-vernieuwen, automatiseringen-voor-je-bedrijf, werk/le-grand-service

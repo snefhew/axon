@@ -363,9 +363,9 @@ footer a{color:#d5deec;text-decoration:none}
   <div class="wrap hero-grid">
     <div>
       <h1 class="rv">Websites voor <span>zzp en mkb.</span></h1>
-      <p class="sub rv">Ontwerp, bouw en hosting door één vast aanspreekpunt. Vanaf €199, binnen twee weken online.</p>
+      <p class="sub rv" id="hero-sub" aria-live="polite">Ontwerp, bouw en hosting, alles geregeld door één vast team. Vanaf €199, binnen twee weken online.</p>
       <div class="hero-actions rv">
-        <a href="#contact" class="btn">Vraag een offerte aan <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+        <a href="#contact" class="btn"><span id="hero-cta">Vraag een offerte aan</span> <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
         <a href="#werk" class="textlink">Bekijk werk</a>
       </div>
     </div>
@@ -376,7 +376,7 @@ footer a{color:#d5deec;text-decoration:none}
         <button data-mode="mkb" aria-pressed="false">Mkb</button>
       </div>
       <div class="win" aria-hidden="true">
-        <div class="win-bar"><i></i><i></i><i></i><span class="url" id="url">jouwnaam.nl</span></div>
+        <div class="win-bar"><i></i><i></i><i></i><span class="url" id="url">www.jouwnaam.nl</span></div>
         <div class="screen">
           <div class="pg on" data-pg="zzp">
             <div class="b navrow" style="--i:0"><span class="dot"></span><span class="sp"></span><span class="ln"></span><span class="ln"></span><span class="ln"></span><span class="pill"></span></div>
@@ -423,7 +423,7 @@ footer a{color:#d5deec;text-decoration:none}
       </div>
       <div class="float f-mail" aria-hidden="true">
         <span class="ic"><svg viewBox="0 0 18 18" fill="none" stroke="#0e2140" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M2.5 5l6.5 5 6.5-5"/></svg></span>
-        <div><b>Nieuwe aanvraag</b><span id="f-mail-from">via jouwnaam.nl</span></div>
+        <div><b>Nieuwe aanvraag</b><span id="f-mail-from">via www.jouwnaam.nl</span></div>
       </div>
       <div class="float f-seo" aria-hidden="true">
         <span class="ic"><svg viewBox="0 0 18 18" fill="none" stroke="#0e2140" stroke-width="1.6" stroke-linecap="round"><circle cx="8" cy="8" r="5"/><path d="M12 12l4 4"/></svg></span>
@@ -442,7 +442,7 @@ footer a{color:#d5deec;text-decoration:none}
       <div class="case">
         <a class="show rv" href="https://mentinkopmaat.nl" target="_blank" rel="noopener" aria-label="Open mentinkopmaat.nl">
           <div class="browser">
-            <div class="win-bar"><i></i><i></i><i></i><span class="url">mentinkopmaat.nl</span></div>
+            <div class="win-bar"><i></i><i></i><i></i><span class="url">www.mentinkopmaat.nl</span></div>
             <div class="scroller"><img src="werk-mentink-lang.webp" alt="De website van Mentink op Maat" loading="lazy" width="1200" height="2400"></div>
           </div>
           <div class="phone-s"><img src="werk-mentink-mob.webp" alt="" loading="lazy" width="360" height="1938"></div>
@@ -461,13 +461,13 @@ footer a{color:#d5deec;text-decoration:none}
               <li>Hosting, domein en SSL geregeld</li>
             </ul>
           </div>
-          <a class="textlink" href="https://mentinkopmaat.nl" target="_blank" rel="noopener">mentinkopmaat.nl</a>
+          <a class="textlink" href="https://mentinkopmaat.nl" target="_blank" rel="noopener">www.mentinkopmaat.nl</a>
         </div>
       </div>
       <div class="case flip">
         <a class="show rv" href="https://legrandservice.nl" target="_blank" rel="noopener" aria-label="Open legrandservice.nl">
           <div class="browser">
-            <div class="win-bar"><i></i><i></i><i></i><span class="url">legrandservice.nl</span></div>
+            <div class="win-bar"><i></i><i></i><i></i><span class="url">www.legrandservice.nl</span></div>
             <div class="scroller"><img src="werk-legrand-lang.webp" alt="De website van Le Grand Service" loading="lazy" width="1200" height="3416"></div>
           </div>
           <div class="phone-s"><img src="werk-legrand-mob.webp" alt="" loading="lazy" width="360" height="1938"></div>
@@ -486,7 +486,7 @@ footer a{color:#d5deec;text-decoration:none}
               <li>Eigen domein, SSL en hosting geregeld</li>
             </ul>
           </div>
-          <a class="textlink" href="https://legrandservice.nl" target="_blank" rel="noopener">legrandservice.nl</a>
+          <a class="textlink" href="https://legrandservice.nl" target="_blank" rel="noopener">www.legrandservice.nl</a>
         </div>
       </div>
     </div>
@@ -527,7 +527,7 @@ footer a{color:#d5deec;text-decoration:none}
             <li><b>Snel en veilig</b><span>Korte laadtijd, SSL inbegrepen.</span></li>
             <li><b>Van jou</b><span>Site en domein op jouw naam.</span></li>
           </ul>
-          <p class="note">€199 is een site van één pagina. Meer pagina's maken het iets meer. Je weet vooraf altijd de prijs.</p>
+          <p class="note">Vanaf €199 heb je al een professionele website van één pagina. Wil je meer uitbreiding, zoals extra pagina's of functies? Dan passen we de prijs daarop aan. Je weet altijd vooraf precies waar je aan toe bent.</p>
         </div>
       </article>
 
@@ -709,8 +709,17 @@ document.querySelectorAll('.rv').forEach(el=>{const sib=[...el.parentElement.chi
 
 /* hero build: switch zzp / mkb, auto-cycle until the visitor picks one */
 const build=document.getElementById('build'),url=document.getElementById('url');
-const urls={zzp:'jouwnaam.nl',mkb:'jouwbedrijf.nl'};
+const urls={zzp:'www.jouwnaam.nl',mkb:'www.jouwbedrijf.nl'};
 let mode='zzp',auto=true;
+/* gekozen doelgroep: tekst, knop en formulier passen zich aan (alleen na een klik, niet bij het automatisch wisselen) */
+const pitch={
+  zzp:{sub:"Voor zzp'ers: een site over jou en je werk, met je diensten, je prijzen en een contactformulier. Vanaf €199, binnen twee weken online.",cta:'Vraag een offerte aan voor je zzp-site',soort:'Een kleine site (één pagina)'},
+  mkb:{sub:'Voor het mkb: een site met meerdere pagina\'s voor je diensten, je team en je nieuws, gebouwd om gevonden te worden. Binnen twee weken online.',cta:'Vraag een offerte aan voor je bedrijf',soort:'Een grotere site'}
+};
+function personalize(m){
+  const p=pitch[m];document.getElementById('hero-sub').textContent=p.sub;document.getElementById('hero-cta').textContent=p.cta;
+  const s=document.querySelector('select[name="soort"]');if(s)[...s.options].forEach(o=>{if(o.text===p.soort)s.value=o.value;});
+}
 const floats=[...build.querySelectorAll('.float')],mailFrom=document.getElementById('f-mail-from');
 let ft;
 function showPage(m){
@@ -725,7 +734,7 @@ function setMode(m){
   url.textContent=urls[m];mailFrom.textContent='via '+urls[m];
   setTimeout(()=>showPage(m),350);
 }
-build.querySelectorAll('.modes button').forEach(b=>b.addEventListener('click',()=>{auto=false;setMode(b.dataset.mode);}));
+build.querySelectorAll('.modes button').forEach(b=>b.addEventListener('click',()=>{auto=false;setMode(b.dataset.mode);personalize(b.dataset.mode);}));
 setInterval(()=>{if(auto&&!document.hidden)setMode(mode==='zzp'?'mkb':'zzp');},6500);
 build.querySelectorAll('.pg.on').forEach(p=>p.classList.remove('on'));
 new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){setTimeout(()=>showPage('zzp'),300);o.disconnect();}}).observe(build);
